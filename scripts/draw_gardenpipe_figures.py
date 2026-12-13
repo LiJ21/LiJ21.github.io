@@ -112,7 +112,7 @@ def budget():
     f.text(96, 214, 'Any number of dates', 13, anchor='middle', fill=MUTED)
     f.rule(216, 50, 216, 306, LINE)
     f.text(240, 66, 'In memory', 14, bold=True)
-    f.text(240, 86, 'Fixed by settings you choose', 13, fill=MUTED)
+    f.text(240, 86, 'Depends on settings and reader behavior', 13, fill=MUTED)
     f.box(240, 104, 138, 72, ['One window', 'plus look-ahead'])
     f.box(408, 104, 118, 72, ['One batch', 'rows × columns'])
     f.box(556, 104, 140, 72, ['Model state', 'depends on model'], dark=True)

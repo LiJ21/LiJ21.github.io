@@ -6,6 +6,15 @@
     <description>Notes on machine learning, systems, markets, and physics.</description>
     <language>en</language>
     <item>
+      <title>Arbitrarily large data, bounded memory</title>
+      <link>https://jjli.info/blog/gardenpipe-bounded-memory/</link>
+      <guid>https://jjli.info/blog/gardenpipe-bounded-memory/</guid>
+      <description>We introduce GardenPipe, a training framework for a single workstation that treats memory as a budget you set. Its design rests on one question: how little of the past can each step keep?</description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Machine learning</category>
+      <category>Systems</category>
+    </item>
+    <item>
       <title>Ultra-low-latency inference with trees</title>
       <link>https://jjli.info/blog/qleaf-inference-latency/</link>
       <guid>https://jjli.info/blog/qleaf-inference-latency/</guid>

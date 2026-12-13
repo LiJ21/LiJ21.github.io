@@ -14,7 +14,7 @@
 <text x="96.0" y="214.0" font-size="13" font-weight="400" text-anchor="middle" fill="#505050">Any number of dates</text>
 <path d="M216.0 50.0 L216.0 306.0" fill="none" stroke="#d2d2d2" stroke-width="1"/>
 <text x="240.0" y="66.0" font-size="14" font-weight="600" text-anchor="start" fill="#111111">In memory</text>
-<text x="240.0" y="86.0" font-size="13" font-weight="400" text-anchor="start" fill="#505050">Fixed by settings you choose</text>
+<text x="240.0" y="86.0" font-size="13" font-weight="400" text-anchor="start" fill="#505050">Depends on settings and reader behavior</text>
 <rect x="240.0" y="104.0" width="138.0" height="72.0" rx="4" fill="#f5f5f5" stroke="#d2d2d2"/>
 <text x="309.0" y="136.0" font-size="14" font-weight="400" text-anchor="middle" fill="#111111">One window</text>
 <text x="309.0" y="154.0" font-size="14" font-weight="400" text-anchor="middle" fill="#111111">plus look-ahead</text>

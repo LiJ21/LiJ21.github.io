@@ -391,6 +391,13 @@
     "source": "Title, author, topic, DOI…",
     "source_hash": "d2ddc940f089551754f950382e4e847e6facd1bf860826d5514a688fd6a5b701"
   },
+  "attribute.20050d0489ac8565": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Forecasts for two weeks",
+    "source_hash": "a11132489b7216a46d69e6327b69ae0d3572840a2a8d0938cf601a13cef10856"
+  },
   "attribute.2aade319b836cd4f": {
     "context": "blog/qleaf-inference-latency/index.html",
     "protected": {
@@ -401,6 +408,20 @@
     },
     "source": "⟦0⟧ communication and tree evaluation",
     "source_hash": "abf0f62d614ff3436b42eb2b8126bdd818f5214a04df6a97b7074e004f8382eb"
+  },
+  "attribute.2b839fe3744c8f15": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Test error falls as the linear model widens and approaches the gradient boosting level. Labels give the size of the X prime X matrix.",
+    "source_hash": "476dc21ac12e6cde6603b00aeeb4e070b64713795dce39d186e56260fe0298cd"
+  },
+  "attribute.2e8267ff858115eb": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Memory over time under a limit",
+    "source_hash": "f2a8a3eeb8e44add17ddb5841cc92ed72a4ff7b2f44dcc74492b8b99814896dd"
   },
   "attribute.4440572fbcef80ec": {
     "context": "blog/qleaf-inference-latency/index.html",
@@ -441,6 +462,13 @@
     "source": "Initially, ⟦0⟧ blocks converge on a shared atomic sum and completion counter, and the last block publishes one result. Alternatively, each block writes to its own pinned host-memory slot across ⟦1⟧, and the ⟦2⟧ sums the values.",
     "source_hash": "c49c0545a0d8819d0b3de1e4d129aa16ca6b9937484f6e60616ba614c9153b8e"
   },
+  "attribute.675856edc7ca6737": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Under a one gibibyte limit, the streamed run stays below the limit until it finishes. The materialized run climbs to the limit and is killed.",
+    "source_hash": "a717512d7325a81be26ed12b04bea4f291bf37c78f17040eaef5a63febb7f33b"
+  },
   "attribute.6b9fa95d1e4cd1ab": {
     "context": "projects.html",
     "protected": {},
@@ -470,6 +498,20 @@
     "source": "Per-request thread creation repeats startup, evaluation, and joining for every row. ⟦0⟧ starts workers once, then repeatedly publishes a pointer, evaluates trees, and collects results.",
     "source_hash": "17bf69e0a10b4dfead17b630a0950965bf2f11a478abd3d0ad03c547cd79e464"
   },
+  "attribute.7d4557c9848abd33": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Test error against model width",
+    "source_hash": "8c32f25a8ea0a4195e4f25d3c8038e26b65e8760cae4f637d45c9a81d7c7f935"
+  },
+  "attribute.7e2e4c14cbbf2b1a": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak memory of the materialized run rises in a straight line with the number of rows. Peak memory of the streamed run stays flat.",
+    "source_hash": "a50d45aba17417b84069b2212aada823e229cca09efec497a99b717bdc6e7962"
+  },
   "attribute.7f0c96e00be1612b": {
     "context": "blog/qleaf-inference-latency/index.html",
     "protected": {
@@ -484,6 +526,39 @@
     },
     "source": "The host sends a feature row across ⟦0⟧, the ⟦1⟧ evaluates resident trees and coordinates results, and output returns across ⟦2⟧. Timing covers the complete round trip.",
     "source_hash": "83d163bf73768a78ba49cd5e3c2e88f58b3fe85d1e03106b4e22efb6ecae842e"
+  },
+  "attribute.882cbd48e9d1220c": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "2015"
+    },
+    "replacements": {
+      "⟦0⟧": "2015"
+    },
+    "source": "Observed temperature with ridge and persistence forecasts for one winter week and one summer week of ⟦0⟧. Ridge follows the daily cycle; persistence lags it by six hours.",
+    "source_hash": "994eece0e5a092dfe3fa427c48ae1bc690f93f6490efc5170bf7c747876df8a4"
+  },
+  "attribute.a25ae97fa1a6b0e2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Files on disk grow with the data. The working set contains windows, batches, prefetch, runtime buffers, and model state. The batch budget does not cap all of these terms.",
+    "source_hash": "24a6f76cb1eeeb21b20ff194a4c799a142d4fcdc8db910663e36d5ccc5e38074"
+  },
+  "attribute.ad49306f5fed6c4d": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "500",
+      "⟦2⟧": "720"
+    },
+    "replacements": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "500",
+      "⟦2⟧": "720"
+    },
+    "source": "Peak memory against rows per date. The first version climbs past the ⟦0⟧ GiB limit. With both fixes the peak stays between ⟦1⟧ and ⟦2⟧ MiB, and it is flat when the look-ahead is held fixed.",
+    "source_hash": "e6a8ded07ea94e3d71e1159ba1cdc116f1064dd89856ac9f5d6a751f71d5bd49"
   },
   "attribute.ad49fb1cbcf92c71": {
     "context": "blog/qleaf-inference-latency/index.html",
@@ -506,6 +581,41 @@
     },
     "source": "⟦0⟧ worker lifetime comparison",
     "source_hash": "6d76a0ae2e35c9fa3ce01ca04467cbcc985d65408b46b5fbed17994357fe0104"
+  },
+  "attribute.d3a41593e8c7138a": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak memory against dataset size",
+    "source_hash": "17624be545e759b2d34f26512798e631eb5251bc4a243d5fc27ce590ec66eeaa"
+  },
+  "attribute.d859ea340587d956": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Two heat maps of mean forecast error by month and issue hour. The ridge model shows bands of bias of up to two degrees. Gradient boosting shows far less structure.",
+    "source_hash": "e77fa547565fc30f1158dc2856b7948434bf3d9365dccaf6fc938092a465f068"
+  },
+  "attribute.e71cd4c1cc2b3680": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "What grows with the data",
+    "source_hash": "543c67012cb6b58965021766c12d248d9c277aa1c25fe00bbcfaf40b0eb024d2"
+  },
+  "attribute.e93127ccccd7005d": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak memory against rows per date",
+    "source_hash": "32d1ae644690949d3d3ef50b78d95cec0be2bb5b5a7302ee69fe9d861a44563e"
+  },
+  "attribute.e95eb24cc0e72e1d": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Mean forecast error by month and hour",
+    "source_hash": "411c2b80c444e93aa04f4bd8be84c4c0b21cdb8650282b56a4a23513951749d9"
   },
   "attribute.eb355944b92d1058": {
     "context": "blog/qleaf-inference-latency/index.html",
@@ -535,6 +645,24 @@
     },
     "source": "Notes · ⟦0⟧",
     "source_hash": "54709ede87837963252de4f7411bbd87675d5a5e8d2d785d60d8c7cb423d7acc"
+  },
+  "blog/gardenpipe-bounded-memory/index.html.description": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "We introduce GardenPipe, a training framework for a single workstation that treats memory as a budget you set. Its design rests on one question: how little of the past can each step keep?",
+    "source_hash": "a11b711d874b12bffba2938f18588bdd4c0ef5990ebd78e0eea29bdbd354fe00"
+  },
+  "blog/gardenpipe-bounded-memory/index.html.title": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "Jiajun Li"
+    },
+    "replacements": {
+      "⟦0⟧": "Jiajun Li"
+    },
+    "source": "Arbitrarily large data, bounded memory · ⟦0⟧",
+    "source_hash": "bcff80b26dc410fd935eb9095542eab13caec73b012909691dfaaf244037e502"
   },
   "blog/qleaf-inference-latency/index.html.description": {
     "context": "blog/qleaf-inference-latency/index.html",
@@ -657,6 +785,425 @@
     },
     "source": "Contact · ⟦0⟧",
     "source_hash": "c76451046dbf0d82683151d84345fdfdf27226729b777fc3db5046242b577ce5"
+  },
+  "diagram.bias-map.1": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Mean forecast bias by month and issue hour for two models",
+    "source_hash": "ee9aa2ea344a636490a4beb529f706733d5cc45721301a61a47cab7e781ac0bc"
+  },
+  "diagram.bias-map.297": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "J",
+    "source_hash": "1360977f74cff740ce2a0526bffdab67989bd62ea9beb80c37ff22a1f5d57ed3"
+  },
+  "diagram.bias-map.298": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "F",
+    "source_hash": "4079d3498ee6e16d17b9f0854a32e9787e3d08d1f284df9af90cda42eaf89083"
+  },
+  "diagram.bias-map.299": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "M",
+    "source_hash": "17ca02b25e2b692a47e36d8800c862d4d0aae92ca4cf9ddc4548ed00f357822b"
+  },
+  "diagram.bias-map.300": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "A",
+    "source_hash": "a47b66f6db4158099bdab2cffbda35775a4d11ec44db004c75adf10912370593"
+  },
+  "diagram.bias-map.301": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "M",
+    "source_hash": "17ca02b25e2b692a47e36d8800c862d4d0aae92ca4cf9ddc4548ed00f357822b"
+  },
+  "diagram.bias-map.302": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "J",
+    "source_hash": "1360977f74cff740ce2a0526bffdab67989bd62ea9beb80c37ff22a1f5d57ed3"
+  },
+  "diagram.bias-map.303": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "J",
+    "source_hash": "1360977f74cff740ce2a0526bffdab67989bd62ea9beb80c37ff22a1f5d57ed3"
+  },
+  "diagram.bias-map.304": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "A",
+    "source_hash": "a47b66f6db4158099bdab2cffbda35775a4d11ec44db004c75adf10912370593"
+  },
+  "diagram.bias-map.305": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "S",
+    "source_hash": "60e1b8f0a8fac28a19c9516791a3f3f7d6c2433ade716a7353574613f19516c7"
+  },
+  "diagram.bias-map.306": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "O",
+    "source_hash": "976a95e475f819a9d6ef97da17df811180b5d8b386b71c5e7c04b275b84352c6"
+  },
+  "diagram.bias-map.307": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "N",
+    "source_hash": "9b2c1e02b21ce8d8fde5ef64f30cb5d7890ee344bbc81d30e225c43ec2f100c7"
+  },
+  "diagram.bias-map.308": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "D",
+    "source_hash": "5014ad58e7a5de9b2de3edd4f6599eda0761d9d3993e4dea2f6de33f2ba056ec"
+  },
+  "diagram.bias-map.313": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Gradient boosting",
+    "source_hash": "d95e9e97c882ea68d7a5c4bdb9e7b10c812f98fd707bece21ee4f4b742235ba8"
+  },
+  "diagram.bias-map.602": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "J",
+    "source_hash": "1360977f74cff740ce2a0526bffdab67989bd62ea9beb80c37ff22a1f5d57ed3"
+  },
+  "diagram.bias-map.603": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "F",
+    "source_hash": "4079d3498ee6e16d17b9f0854a32e9787e3d08d1f284df9af90cda42eaf89083"
+  },
+  "diagram.bias-map.604": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "M",
+    "source_hash": "17ca02b25e2b692a47e36d8800c862d4d0aae92ca4cf9ddc4548ed00f357822b"
+  },
+  "diagram.bias-map.605": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "A",
+    "source_hash": "a47b66f6db4158099bdab2cffbda35775a4d11ec44db004c75adf10912370593"
+  },
+  "diagram.bias-map.606": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "M",
+    "source_hash": "17ca02b25e2b692a47e36d8800c862d4d0aae92ca4cf9ddc4548ed00f357822b"
+  },
+  "diagram.bias-map.607": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "J",
+    "source_hash": "1360977f74cff740ce2a0526bffdab67989bd62ea9beb80c37ff22a1f5d57ed3"
+  },
+  "diagram.bias-map.608": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "J",
+    "source_hash": "1360977f74cff740ce2a0526bffdab67989bd62ea9beb80c37ff22a1f5d57ed3"
+  },
+  "diagram.bias-map.609": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "A",
+    "source_hash": "a47b66f6db4158099bdab2cffbda35775a4d11ec44db004c75adf10912370593"
+  },
+  "diagram.bias-map.610": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "S",
+    "source_hash": "60e1b8f0a8fac28a19c9516791a3f3f7d6c2433ade716a7353574613f19516c7"
+  },
+  "diagram.bias-map.611": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "O",
+    "source_hash": "976a95e475f819a9d6ef97da17df811180b5d8b386b71c5e7c04b275b84352c6"
+  },
+  "diagram.bias-map.612": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "N",
+    "source_hash": "9b2c1e02b21ce8d8fde5ef64f30cb5d7890ee344bbc81d30e225c43ec2f100c7"
+  },
+  "diagram.bias-map.613": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "D",
+    "source_hash": "5014ad58e7a5de9b2de3edd4f6599eda0761d9d3993e4dea2f6de33f2ba056ec"
+  },
+  "diagram.bias-map.618": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Hour the forecast is issued",
+    "source_hash": "ec3787c535d4e5550713985e91d44510d9c7c2e732795ab4324fc708c2ed81d8"
+  },
+  "diagram.bias-map.619": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Hour the forecast is issued",
+    "source_hash": "ec3787c535d4e5550713985e91d44510d9c7c2e732795ab4324fc708c2ed81d8"
+  },
+  "diagram.bias-map.661": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {
+      "⟦0⟧": "2"
+    },
+    "replacements": {
+      "⟦0⟧": "2"
+    },
+    "source": "−⟦0⟧ °C, too cold",
+    "source_hash": "9c2bbb688df97d87195fd77f005900414e8fdfa5457ecfa5d2b9192d3dc1d2fa"
+  },
+  "diagram.bias-map.662": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {
+      "⟦0⟧": "2"
+    },
+    "replacements": {
+      "⟦0⟧": "2"
+    },
+    "source": "+⟦0⟧ °C, too warm",
+    "source_hash": "e80fbd61a8b89308051546fe6ce1253cf68c55ce7aeeb7ff3e90169804fb4d87"
+  },
+  "diagram.bias-map.7": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "MEAN FORECAST ERROR BY MONTH AND ISSUE HOUR",
+    "source_hash": "6a7c00e0727da64d76ca33eb8bf5045c6753de22f312dd76c3b07a43767f3dfa"
+  },
+  "diagram.bias-map.8": {
+    "context": "assets/posts/gardenpipe-bounded-memory/bias-map.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Ridge",
+    "source_hash": "23bd531f716fa9f4c36ca12be5701f814e97038e3e6f0c127504539e19b11d56"
+  },
+  "diagram.budget.1": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "What GardenPipe holds in memory, and what grows with the data",
+    "source_hash": "f39411dde04c39d6ef51b9c2ce3e6cb24ac38c2f84aedef231e1cec6cc77fdf1"
+  },
+  "diagram.budget.14": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "One file per date",
+    "source_hash": "f753f55c71d5a77f3fb177364349dd3dc77ec7a981125806a67d045e40f54167"
+  },
+  "diagram.budget.15": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Any number of dates",
+    "source_hash": "50dde93a25d2e5db2156123f52b32b6b8c3f39a5e32c150e4ab9d124411ed4d1"
+  },
+  "diagram.budget.17": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "In memory",
+    "source_hash": "767b81c2714a5ebf0796863241ddeb9dab711d69bf3f308cd8a7772a5e73f612"
+  },
+  "diagram.budget.18": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Depends on settings and reader behavior",
+    "source_hash": "5123827401f8a4b12a7ebf3931eb358d65feb4076d4f18e822a65681d745f82d"
+  },
+  "diagram.budget.20": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "One window",
+    "source_hash": "059bd2ae73855f56bd144763e5d3f629d97726e553588f172d57263579c6009d"
+  },
+  "diagram.budget.21": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "plus look-ahead",
+    "source_hash": "8822748bd682159e8ac7e627e2735e1c1d02866a79cd7eb903ce4038451a0558"
+  },
+  "diagram.budget.23": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "One batch",
+    "source_hash": "e20e484ed1bb50c5bb8c06eb201c095eadbeb7971c90f9c45b1fde0598421601"
+  },
+  "diagram.budget.24": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "rows × columns",
+    "source_hash": "9dbd6582ecd8d9e272ddcb7bcd3da27ae8e81553f648c8a2714690f316bb38a5"
+  },
+  "diagram.budget.26": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Model state",
+    "source_hash": "9de14a73d31fb4f65780c97227641df915f355788c16e110a7016f33b5521541"
+  },
+  "diagram.budget.27": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "depends on model",
+    "source_hash": "f93380d7644025a57fdd0be8312d1249d16d5b6f79201c5dc57a50708cc2d43a"
+  },
+  "diagram.budget.32": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Prefetch budget, counted in bytes",
+    "source_hash": "c05ff53a9790006c59aa38a73835d2dea0c96a24ea462dc0d33f336e66e1defd"
+  },
+  "diagram.budget.34": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Interpreter, libraries, reader buffers",
+    "source_hash": "d9744e9b9b8affa31578e0b0ebfc2d54e225cb916e2cd63a60e47477050d2203"
+  },
+  "diagram.budget.7": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "WHAT GROWS, AND WHAT DOES NOT",
+    "source_hash": "d1096d06ad34620dbabb9de665a0b20243ab0bb8e98eac6aac881c7e27e1f6bb"
+  },
+  "diagram.budget.8": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "On disk",
+    "source_hash": "d04a519a16ee3793b5dbe95cc0dbc3113740057f3a4d531deafe1e360d29509f"
+  },
+  "diagram.budget.9": {
+    "context": "assets/posts/gardenpipe-bounded-memory/budget.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Grows with the data",
+    "source_hash": "0bda3315fbd72b51b0e0f2a713ec35bf3881ca36f1c070e6f6f6bcf6761b9e87"
+  },
+  "diagram.cap.1": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Memory over time for the same job under a one gibibyte limit",
+    "source_hash": "fc5f78f020dd381c4d7b5ec04d1fa5c1cb0668b3a4e498f079b5f1a81597b8f0"
+  },
+  "diagram.cap.11": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Streamed",
+    "source_hash": "c1d1e64174993cf474f3ba333aa695abae280917b108bf1f7c422101c7b53a44"
+  },
+  "diagram.cap.12": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "RSS, GiB",
+    "source_hash": "6009a09382cab365fa1281b73c5ab26ee0b5e3449142dfbf4248f2b5d9edb298"
+  },
+  "diagram.cap.25": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Seconds since the process started",
+    "source_hash": "33739e6bb029516f53feeeeb99b9e6e8dff3bcc6100dca9aba84c3d1fde637a2"
+  },
+  "diagram.cap.27": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {
+      "⟦0⟧": "1"
+    },
+    "replacements": {
+      "⟦0⟧": "1"
+    },
+    "source": "⟦0⟧ GiB limit",
+    "source_hash": "f09d90f3d7f3552e7f6d1a1d54584f4384c60d0498af7dcba4f794254b7ae9de"
+  },
+  "diagram.cap.31": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {
+      "⟦0⟧": "22"
+    },
+    "replacements": {
+      "⟦0⟧": "22"
+    },
+    "source": "Killed at ⟦0⟧ s",
+    "source_hash": "9ac1d2749f20b835e1282a6a4d84d2b9cb78aeba3ee5c990dc490600245c3087"
+  },
+  "diagram.cap.32": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Finished",
+    "source_hash": "65ddc45c63431655c63c4050f942ffe4fb72c25d189eb3e1412d5aa45f9fe089"
+  },
+  "diagram.cap.7": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {
+      "⟦0⟧": "1"
+    },
+    "replacements": {
+      "⟦0⟧": "1"
+    },
+    "source": "THE SAME JOB UNDER A ⟦0⟧ GiB LIMIT",
+    "source_hash": "07988431846da1b309a2dc56a6ef2839f25daf8d57fd4d541fb37acb9f22e524"
+  },
+  "diagram.cap.9": {
+    "context": "assets/posts/gardenpipe-bounded-memory/cap.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Materialized",
+    "source_hash": "b657111104d21fa6d06da4c49c32b2b275e0f097a62eaf457153f37c3eecdea8"
   },
   "diagram.completion.1": {
     "context": "assets/posts/qleaf-inference-latency/completion.svg",
@@ -994,6 +1541,141 @@
     },
     "source": "row ⟦0⟧",
     "source_hash": "2ef808f0d859417a1bb930870293adf3cdebfabd564b93f91790ba37475dab3b"
+  },
+  "diagram.density.1": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak memory against rows per date, before and after the two fixes",
+    "source_hash": "7dd764b65f2fe2fb2046b589da9a75cb651b59446f499828bdf1d56f8dca3e5b"
+  },
+  "diagram.density.11": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Both fixes",
+    "source_hash": "1749b1148d0f65eb84201888a2e8171cc1513a49ad7aa95f1a6855372856f119"
+  },
+  "diagram.density.13": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Both fixes, same look-ahead in rows",
+    "source_hash": "c052ec163bd1800b35b5256e82d75e6b064b1a0fd6a6a6d7dcd4614c1021dfe3"
+  },
+  "diagram.density.14": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak RSS, GiB",
+    "source_hash": "cab19269ad2e93a58b029bb3c913b0a2d25ced9f8cc64910bf02caa312463d7c"
+  },
+  "diagram.density.22": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "1M",
+    "source_hash": "fc59b6bae9961aea12ebefbe38577920f9c547c3f8f6a1eeeca95d887f01aa78"
+  },
+  "diagram.density.23": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "4M",
+    "source_hash": "b297da9acfa6ed466d2935a8c168f665f161f3959f3a7dca3bc2f1736510081d"
+  },
+  "diagram.density.24": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "10M",
+    "source_hash": "e09cd9a8a376b70ad37f2348589d3919ce8db9d2bccd3553d7b54cd42e53e240"
+  },
+  "diagram.density.25": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "20M",
+    "source_hash": "5396f31c5ec7e94bcffb5d33ac6e5f23796fa24b79d49b4b58a7182805f34154"
+  },
+  "diagram.density.26": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "40M",
+    "source_hash": "7a787967ef72717eddf58f125e040cf61b6dd6890581c13b277ed25cf2a14b58"
+  },
+  "diagram.density.27": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "80M",
+    "source_hash": "62fb1442a51da6ba1f0106e19f4700f719cc8f5b2a2a47ede897cdded94ae158"
+  },
+  "diagram.density.28": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Rows per date, five dates (logarithmic)",
+    "source_hash": "6874573064f65760cd8f6a42bf97846517b26a0080051829e4b47e9ae6c17a46"
+  },
+  "diagram.density.30": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {
+      "⟦0⟧": "1"
+    },
+    "replacements": {
+      "⟦0⟧": "1"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "717bfec365c873fe7d7ba9ec31d1572eaa57a685ffd7328333d44500ebe5ff61"
+  },
+  "diagram.density.58": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {
+      "⟦0⟧": "1.1"
+    },
+    "replacements": {
+      "⟦0⟧": "1.1"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "eccd1cf404633d057b462ab61ffa351c0b63f05df263e8df1d113e6dcb78d95a"
+  },
+  "diagram.density.59": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {
+      "⟦0⟧": "722"
+    },
+    "replacements": {
+      "⟦0⟧": "722"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "4656bca7ff074188c51960e6610aadc998e4aa4ce2d467f12f57d51c8560fc0e"
+  },
+  "diagram.density.60": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {
+      "⟦0⟧": "617"
+    },
+    "replacements": {
+      "⟦0⟧": "617"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "243581ca416372e60d62460e36f4d2e3af13bb1f0c68cabb2047d7627887553b"
+  },
+  "diagram.density.7": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "PEAK MEMORY AS EACH DATE GROWS",
+    "source_hash": "0db5b0f2094578e70ede48579cc7a4d72bb82ab0741e35039756443648f7615e"
+  },
+  "diagram.density.9": {
+    "context": "assets/posts/gardenpipe-bounded-memory/density.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "First version",
+    "source_hash": "0b02dc6778cb2a85a870d5a80863fb4b12c035625c6ff51774ffdced475e0d8c"
   },
   "diagram.framework.1": {
     "context": "assets/posts/qleaf-inference-latency/framework.svg",
@@ -1489,6 +2171,229 @@
     "source": "MEASURE THE COMPLETE ROUND TRIP",
     "source_hash": "ad77d4ea9a0aaee6b5ffcd40c99e77ab7e0d5bcd6ebeac951986f29d8076cff7"
   },
+  "diagram.scale.1": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak memory against dataset size, streaming and materialized",
+    "source_hash": "184c057bcbbd0d32f40aa9d123481c596230355773851cc418956d381c803ce2"
+  },
+  "diagram.scale.11": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Streamed",
+    "source_hash": "c1d1e64174993cf474f3ba333aa695abae280917b108bf1f7c422101c7b53a44"
+  },
+  "diagram.scale.12": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak RSS, GiB",
+    "source_hash": "cab19269ad2e93a58b029bb3c913b0a2d25ced9f8cc64910bf02caa312463d7c"
+  },
+  "diagram.scale.29": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Rows in the dataset, millions",
+    "source_hash": "2f1c7c265e14c1449f7950b2dcdf613206e51daf493449cb085b7052053ca2c6"
+  },
+  "diagram.scale.56": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {
+      "⟦0⟧": "16.5"
+    },
+    "replacements": {
+      "⟦0⟧": "16.5"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "436d6c4e42549a3dee62935a6450610f2a2704bca5567f98939e280d3c4cf875"
+  },
+  "diagram.scale.57": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {
+      "⟦0⟧": "0.6"
+    },
+    "replacements": {
+      "⟦0⟧": "0.6"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "e3f343e0ed4721fd8fd45b575d345416ebd3e4411d0995666f3d7dd5da429bfb"
+  },
+  "diagram.scale.7": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "PEAK MEMORY AS THE DATA GROW",
+    "source_hash": "54cd87665fae200ec4c1aa221d9897756dc77e26bcd5cdc9d9cd5b1a0318b390"
+  },
+  "diagram.scale.9": {
+    "context": "assets/posts/gardenpipe-bounded-memory/scale.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Materialized in memory",
+    "source_hash": "e79743fe0cd71e36e74cd3443a6acd61490a62599a476beed2d3e32f23d9ae22"
+  },
+  "diagram.weeks.1": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {
+      "⟦0⟧": "2015"
+    },
+    "replacements": {
+      "⟦0⟧": "2015"
+    },
+    "source": "Observed temperature and six-hour forecasts for two weeks of ⟦0⟧",
+    "source_hash": "bfbe6823ee35d51b36105600459bda65dab65a6d1981cb3434728de3e6efa464"
+  },
+  "diagram.weeks.11": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Ridge",
+    "source_hash": "23bd531f716fa9f4c36ca12be5701f814e97038e3e6f0c127504539e19b11d56"
+  },
+  "diagram.weeks.13": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Persistence",
+    "source_hash": "0b45fac81061bfdfef27093f471490c6e1ac5c612d67d546281c63a88bc038f0"
+  },
+  "diagram.weeks.24": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {
+      "⟦0⟧": "12",
+      "⟦1⟧": "18"
+    },
+    "replacements": {
+      "⟦0⟧": "12",
+      "⟦1⟧": "18"
+    },
+    "source": "Winter, ⟦0⟧–⟦1⟧ January",
+    "source_hash": "51f874c5671321bfbf27107574c7cde91dbbc59eabadb2eda77af03c867e0447"
+  },
+  "diagram.weeks.49": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {
+      "⟦0⟧": "13",
+      "⟦1⟧": "19"
+    },
+    "replacements": {
+      "⟦0⟧": "13",
+      "⟦1⟧": "19"
+    },
+    "source": "Summer, ⟦0⟧–⟦1⟧ July",
+    "source_hash": "632991789ee182728ac9ff7eda19634d3d6a9266e973709064a5698a24be161c"
+  },
+  "diagram.weeks.62": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Days since Monday",
+    "source_hash": "e017a86315b6ff8d42439605327fb9f923820ed7200901ac6f6d5c402315cda7"
+  },
+  "diagram.weeks.7": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {
+      "⟦0⟧": "2015"
+    },
+    "replacements": {
+      "⟦0⟧": "2015"
+    },
+    "source": "SIX-HOUR FORECASTS, TWO FIXED WEEKS OF ⟦0⟧",
+    "source_hash": "193bd6d4822fde2764ea3e3e97d94300bf65b59d34365769e0f22d8da6e4c7aa"
+  },
+  "diagram.weeks.9": {
+    "context": "assets/posts/gardenpipe-bounded-memory/weeks.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Observed",
+    "source_hash": "286d8e9aff37f9cebd349ecfb90c772cd0c6998c08e7369fc0869c989e36323b"
+  },
+  "diagram.width.1": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Test error against the number of model features",
+    "source_hash": "1ae36696087d9ada0705a2e487f939ccae95ed2ff0f1ab46579cabf4e6622040"
+  },
+  "diagram.width.24": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Features in the linear model (logarithmic)",
+    "source_hash": "5f93dc4f20ed61fd98f20e0fb8e5a37306d70f8ac0f7dd2750856cbc7fd10dcb"
+  },
+  "diagram.width.26": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {
+      "⟦0⟧": "1.33"
+    },
+    "replacements": {
+      "⟦0⟧": "1.33"
+    },
+    "source": "Gradient boosting, ⟦0⟧ °C, holds rows in memory",
+    "source_hash": "7d22734e70a2ff9819015088c0d1373d90d4efa53f5ee92d8efee74d6f6aa6b9"
+  },
+  "diagram.width.36": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {
+      "⟦0⟧": "2.5"
+    },
+    "replacements": {
+      "⟦0⟧": "2.5"
+    },
+    "source": "⟦0⟧ KiB",
+    "source_hash": "c9578596238181e46e2ce9b741a37fa3c79673cef55b88d52a9f80dd94879ca7"
+  },
+  "diagram.width.37": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {
+      "⟦0⟧": "2"
+    },
+    "replacements": {
+      "⟦0⟧": "2"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "46e51cc8972016189fa7fd84217c9d6eec654cc0e69450fc4253c330d71cbf72"
+  },
+  "diagram.width.38": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {
+      "⟦0⟧": "31"
+    },
+    "replacements": {
+      "⟦0⟧": "31"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "6b2a055eb41cf56081f935b68f40475a47e001e798522ecd8a7b44c712c9c0b4"
+  },
+  "diagram.width.39": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {
+      "⟦0⟧": "123"
+    },
+    "replacements": {
+      "⟦0⟧": "123"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "6833348c5185c9b3ab3f056fd21ff6c21a1a64a1ca3b8b7e2764572e9a62e97d"
+  },
+  "diagram.width.7": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "SPENDING MEMORY ON WIDTH",
+    "source_hash": "8dac2a3cbabe3a126dba45005e63dbdabf4f84d7a9a420ff34c279907acbb52a"
+  },
+  "diagram.width.8": {
+    "context": "assets/posts/gardenpipe-bounded-memory/width.svg",
+    "protected": {},
+    "replacements": {},
+    "source": "Test MAE, °C",
+    "source_hash": "978f32741f6054b007467573c6b176054e8b3acee5a1d682d1a633e9f68d1366"
+  },
   "home.all_notes": {
     "context": "index.html",
     "protected": {},
@@ -1857,6 +2762,2303 @@
     },
     "source": "⟦0⟧ · Quantitative researcher",
     "source_hash": "1c243cc7dd8d365b6e741d16f7d51065d5943096f1830f1999a2d93a3f34376f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block001": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "22"
+    },
+    "replacements": {
+      "⟦0⟧": "22"
+    },
+    "source": "Most people who train models on limited hardware know this failure. You start a promising run, go to bed, and find in the morning that the process was killed ⟦0⟧ minutes after it started. The error names memory, but not the decision that spent it.",
+    "source_hash": "e5957e72330c3dd67a676bfe3af4b4d69d1b1c6c7ed9cc07b27207ff15ddd7ff"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block002": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "That is what makes out-of-memory errors expensive. Peak memory is usually a side effect of the file reader, the feature code, the prefetch queue, and the model, each reasonable on its own. Nobody wrote the number down, so nothing could check it before the run began. The usual remedies work around the problem: a larger machine, a sample of the data, or a cluster for a job that one workstation could do.",
+    "source_hash": "339b9cb14e3f3f3121e5e5200bbb670dd13483db9e3c0f33d2c5e41453e385a8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block003": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<code>collect()</code>"
+    },
+    "replacements": {
+      "⟦0⟧": "<code>collect()</code>"
+    },
+    "source": "GardenPipe starts from a different premise: memory is an input you set, not an output you discover. The name comes from the difference between a fire main and a garden hose. With a fire main there is capacity to spare, and a surge simply goes somewhere. With a garden hose you are watering beds you care about, so you want a steady stream whose rate you control. Data work on one machine is the garden case. The dataset on disk can be many times larger than RAM, and one careless ⟦0⟧ floods the machine.",
+    "source_hash": "86ab6d4d0146a9bc8f13dbeae47b84b692b41e5c4e07ad571ab9d7b99344b1ed"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block004": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "31"
+    },
+    "replacements": {
+      "⟦0⟧": "31"
+    },
+    "source": "In this note, we describe the memory model rather than the code. We begin with the budget and the question underneath it: what does a training run actually need to remember? We then test whether memory stays bounded as the data grow, up to a billion rows on a machine with ⟦0⟧ GiB of RAM. That measurement found a term we had left out of the budget, and the fix came from the same question. Finally, we use real weather data to check that streaming does not change the answer, and to assess how good the fit is. That assessment is less flattering than the first table suggests, and it leads back to memory.",
+    "source_hash": "56c1270a5cddfb572a2236f778252a0631573afe701d15b75d1430f5794a4843"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block005": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦10⟧": "<a href=\"#weather\">",
+      "⟦11⟧": "</a>",
+      "⟦12⟧": "<a href=\"#fit\">",
+      "⟦13⟧": "</a>",
+      "⟦14⟧": "<a href=\"#width\">",
+      "⟦15⟧": "</a>",
+      "⟦16⟧": "<a href=\"#limits\">",
+      "⟦17⟧": "</a>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "<a href=\"#budget\">",
+      "⟦3⟧": "</a>",
+      "⟦4⟧": "<a href=\"#state\">",
+      "⟦5⟧": "</a>",
+      "⟦6⟧": "<a href=\"#bound\">",
+      "⟦7⟧": "</a>",
+      "⟦8⟧": "<a href=\"#density\">",
+      "⟦9⟧": "</a>"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦10⟧": "<a href=\"#weather\">",
+      "⟦11⟧": "</a>",
+      "⟦12⟧": "<a href=\"#fit\">",
+      "⟦13⟧": "</a>",
+      "⟦14⟧": "<a href=\"#width\">",
+      "⟦15⟧": "</a>",
+      "⟦16⟧": "<a href=\"#limits\">",
+      "⟦17⟧": "</a>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "<a href=\"#budget\">",
+      "⟦3⟧": "</a>",
+      "⟦4⟧": "<a href=\"#state\">",
+      "⟦5⟧": "</a>",
+      "⟦6⟧": "<a href=\"#bound\">",
+      "⟦7⟧": "</a>",
+      "⟦8⟧": "<a href=\"#density\">",
+      "⟦9⟧": "</a>"
+    },
+    "source": "⟦0⟧In this note:⟦1⟧ ⟦2⟧The budget⟦3⟧ · ⟦4⟧What to remember⟦5⟧ · ⟦6⟧Does it hold?⟦7⟧ · ⟦8⟧The missing term⟦9⟧ · ⟦10⟧Weather⟦11⟧ · ⟦12⟧The fit⟦13⟧ · ⟦14⟧Width, not length⟦15⟧ · ⟦16⟧Limits⟦17⟧",
+    "source_hash": "d40f22aff3f5c761d18125234596a74b30a009e9d9c85f3e1a1afb87bfb6f328"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block006": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Memory as a budget",
+    "source_hash": "96a962d481ff364288c2856c3f8b5d752865336acffb9a84d3e89c9be022dcc3"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block007": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<code>batch_size</code>"
+    },
+    "replacements": {
+      "⟦0⟧": "<code>batch_size</code>"
+    },
+    "source": "The aim is to make more rows cost time rather than more resident data. GardenPipe reads one date at a time and cuts each date into windows of about ⟦0⟧ rows, with any required look-ahead. For the single-source ridge pipeline tested here, this keeps memory roughly flat as the data grow, provided the feature count, look-ahead in rows, and reader settings stay fixed.",
+    "source_hash": "533441f50a7c40a06eea7d1131c3a1f0ed017bab8557ddb443c8118649f49f1f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr0.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Interpreter and libraries",
+    "source_hash": "80e44339a25984aca6fe1225ad634fc42a09da090753e3a746fba84b066544ea"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr0.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Your environment",
+    "source_hash": "c011a4bec6041df814f58383d4ae2cc6c21eafe983ed8b02638dc36ea4ca5026"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr0.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "No",
+    "source_hash": "ece44570daffc52df2a86b35e66e01b176c8d19e4296d3cda295bcb43f1a4cda"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr1.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Reader and allocator buffers",
+    "source_hash": "679cede3779c5a081308d1a6155265fde32838c226f3588ab9d0fd133a426a2c"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr1.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Thread count, file layout, reader behavior",
+    "source_hash": "88d9c9d9cc172be2c2a7b08ed8bfb8c9369e39ed8c12ca6147924acb1a3d3232"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr1.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Must be checked; streaming alone is not enough",
+    "source_hash": "8cfa6ef9f17a8c035c57d15a764653b04efba1fcc964316fe537a5bb490b2bb4"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr2.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "One window and its look-ahead",
+    "source_hash": "cbf6964c87e21232da61ff2d142f0e930ebabd2d70ac8c88a1d286db001af8b8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr2.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Batch size, target horizon, timestamp density",
+    "source_hash": "2243f1f914a40129ee57fb36c6878258480a6eeb59515ae9cc80d023f54e04fe"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr2.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Yes, if the horizon or one timestamp contains more rows",
+    "source_hash": "2af88c2d847bdfe51ba6e606e36665521088b77fdea21cf8c4beacc8918728aa"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr3.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "8"
+    },
+    "replacements": {
+      "⟦0⟧": "8"
+    },
+    "source": "One batch: rows × columns × ⟦0⟧ bytes",
+    "source_hash": "f15078fff7f16ba0d1be60a7fbc210ebe26c0b6781bba6cef387599b04fa9b71"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr3.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Batch size, feature count",
+    "source_hash": "f7f5134ad81416bb8074ca36a04d93e1276e25f286f82467f9760b42fa7e9a65"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr3.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "No",
+    "source_hash": "ece44570daffc52df2a86b35e66e01b176c8d19e4296d3cda295bcb43f1a4cda"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr4.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Prefetch",
+    "source_hash": "581bd5b43fb0098d08df523e7fd2ccf7e60d95b7496eda696f124573171a1aeb"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr4.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "A budget in bytes",
+    "source_hash": "489d1111d5c251126c6eea7d1d2e23545cbfb49cccc0df51c05d5be1b53f64a3"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr4.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "No",
+    "source_hash": "ece44570daffc52df2a86b35e66e01b176c8d19e4296d3cda295bcb43f1a4cda"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr5.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Model state",
+    "source_hash": "9de14a73d31fb4f65780c97227641df915f355788c16e110a7016f33b5521541"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr5.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "The model",
+    "source_hash": "76e99f33c8ff4485fb7d0c130841c706f0456729775f2ca224039df95600376b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.tbody1.tr5.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Depends on the model",
+    "source_hash": "1033fe18860179424d69d603379b2cf290c81c3ba8a81b1ea94f3c75326d63c8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.thead0.tr0.th0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Term",
+    "source_hash": "1cb10f67116e5446cf74eb8e01d37bc20f5f32813a1bfe620e1dd25aaae27be3"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.thead0.tr0.th1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Set by",
+    "source_hash": "28f51ef6e8897d2779dd1da531d0b9c1031cd353def93b37745b820a24d4e8e0"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block008.thead0.tr0.th2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Grows with the data?",
+    "source_hash": "bf6eb0cdd4b08215d2d3ec7551aff34c9f469d0e0b39b52710f9d633babdb06c"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block009.figcaption1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "The working set can stay fixed while the files grow, provided window state and model state stay fixed too. Reader buffers sit outside the configured batch budget and must be checked separately.",
+    "source_hash": "855a1ff88d25f784131c60b63d2d4391dc648ea20b4b992f95823532b5625b70"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block010": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Two design choices make this more than arithmetic. First, prefetch is budgeted in bytes, not queue slots. A queue of ten batches is not a memory bound, because it says nothing about how large a batch is. Each worker reserves credit before it builds a batch, the credit travels with the batch, and it is released only when the consumer lets go. While a batch exists both as a DataFrame and as NumPy arrays, it is charged twice.",
+    "source_hash": "ec362d18900cf67c639640399bc5d3a030c76dd27775af5e9ea3d1a4caa8633b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block011": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "0.3",
+      "⟦2⟧": "12",
+      "⟦3⟧": "8,738",
+      "⟦4⟧": "22"
+    },
+    "replacements": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "0.3",
+      "⟦2⟧": "12",
+      "⟦3⟧": "8,738",
+      "⟦4⟧": "22"
+    },
+    "source": "Second, an insufficient batch budget fails at the start. If prefetch cannot hold the batches a pass needs, GardenPipe rejects it before any worker starts. In our test, a ⟦0⟧ MiB budget stopped after ⟦1⟧ seconds, with an error stating what it needed: ⟦2⟧ million bytes, or a batch of at most ⟦3⟧ rows. That catches one cause of the failure at minute ⟦4⟧, at a much lower price. It does not preflight the memory used by every reader, feature, or model.",
+    "source_hash": "42be93a91aad9941a1aac9ece6134f06324530182ebc89f94d88cb7e12883b26"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block012": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "What has to be remembered",
+    "source_hash": "860c8bb25827b24ca8448bde23352a51e5e6f8ba53b8cd0666c14c041d0d09dd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block013": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Streaming is easy. Streaming without changing the answer is the hard part. Cut a dataset into batches naively, and every exponential average restarts at the boundary, every lag goes missing, and every target near the edge disappears. The output looks plausible and is wrong.",
+    "source_hash": "e8b01adeb3caacd3cd155bc4edf4918bb5636895453db20b545b539b2d98836d"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block014": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "The useful question is therefore not how large the data are, but how much of the past each step must keep. For each operation, we want enough state to continue at the next batch without reading the past again. GardenPipe makes that state explicit for everything that crosses a batch boundary.",
+    "source_hash": "55074c9e104ba90621f0b1e67c9bc0d5132c561769cfada9e54fd9a697a14dfb"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr0.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Where the next window starts",
+    "source_hash": "0c396035d0894d53adbe567ab147706b96330432a538c04babd1c3ee809400e1"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr0.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "One row number",
+    "source_hash": "15ccf041ae880d84329409d05f92b0313c7bf5a5026c27ff90f2e27997542913"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr0.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "No",
+    "source_hash": "ece44570daffc52df2a86b35e66e01b176c8d19e4296d3cda295bcb43f1a4cda"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr1.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Exponential average",
+    "source_hash": "d0aa4ca1752d26903af6bb7cd526f45169f2776bdd413915eb21e59c0b2d6a2d"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr1.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "One value and one timestamp",
+    "source_hash": "cc9e3b4c8ce0c2a1f7e2e77bd362a873e0e0129d27682f5d3c0577792f49f9aa"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr1.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "No",
+    "source_hash": "ece44570daffc52df2a86b35e66e01b176c8d19e4296d3cda295bcb43f1a4cda"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr2.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Lag or rolling window",
+    "source_hash": "da35834fbdb64ffde9659d0264dffc53c6d8bc3797d8e01717f56821603ee6bd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr2.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "That much history",
+    "source_hash": "eddc811a8b1e71320b0359c814134f3a77745050e3f7446d9a0cc2cf357704fd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr2.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Fixed in rows; a time window can grow with density",
+    "source_hash": "4cdf0b03951ce76177c011059980b7ad9e5c1a8d26ef4ef86dbb4030e7da330b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr3.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Forward target",
+    "source_hash": "a9bdc9d952d2b42abf526b3e895c5fecac7115ff877171eb8ea575bb7ec6e054"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr3.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "One horizon of look-ahead",
+    "source_hash": "06c9163dfa5d77fe83560a293417154063a44909baa882ddcbf6440f9796a398"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr3.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Only if the horizon spans more rows",
+    "source_hash": "aec9a7c198bfe03f5585471c5f23705f4727aa0d895c027ea1385e342a733e6f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr4.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Ridge regression",
+    "source_hash": "bbe2d61724ca38238afa02c478375a1915fe06b76f4c9811e05de75c8299fd13"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr4.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<em>",
+      "⟦1⟧": "</em>",
+      "⟦2⟧": "<em>",
+      "⟦3⟧": "</em>"
+    },
+    "replacements": {
+      "⟦0⟧": "<em>",
+      "⟦1⟧": "</em>",
+      "⟦2⟧": "<em>",
+      "⟦3⟧": "</em>"
+    },
+    "source": "⟦0⟧X′X⟦1⟧, ⟦2⟧X′y⟦3⟧, counts, and centering/scaling statistics",
+    "source_hash": "d06fcd79abd2740df3ad6e7dd6d3e703005caf26ae39de7649ed9b8c4a1d88c8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr4.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "No",
+    "source_hash": "ece44570daffc52df2a86b35e66e01b176c8d19e4296d3cda295bcb43f1a4cda"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr5.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Neural network",
+    "source_hash": "bff30786ce5e59f46675bd27cab668134dd9fe6b705593678abccd76128d3258"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr5.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Weights and optimizer state",
+    "source_hash": "2f3df0bd304225d6fa009a0d454b0603e3757afa1c593610b3642413e5c6e8a2"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr5.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "No",
+    "source_hash": "ece44570daffc52df2a86b35e66e01b176c8d19e4296d3cda295bcb43f1a4cda"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr6.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Boosted trees, in core",
+    "source_hash": "eb5ff26dfc2a2519af78530bb94d8dd24a037d8a97966632e2199667d7edf654"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr6.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "A quantized copy of the rows",
+    "source_hash": "7a97de72f05a81110db7b4e59c54fc032c0417ac390760df4f68e57dfaad9e66"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.tbody1.tr6.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Yes",
+    "source_hash": "8ccad0d4142ec772837817d2dc392b39f35f327bb74ad1852b124bb1b85dbedd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.thead0.tr0.th0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "What crosses a boundary",
+    "source_hash": "260063430433fa3aa83cb5ca384cd396a8b60272d89ab46ccb6a6cf563d27c58"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.thead0.tr0.th1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "What it must keep",
+    "source_hash": "5800cfbad70b393c998f84a8dcd29f67aff55a0baef955408970e7d870bc2d18"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block015.thead0.tr0.th2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Grows with rows?",
+    "source_hash": "b582ea2da2b0b86c6a9c158eac989f2cff98a3ba082553d5e5d76006e29dc6e8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block016": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<em>",
+      "⟦1⟧": "</em>",
+      "⟦2⟧": "<em>",
+      "⟦3⟧": "</em>",
+      "⟦4⟧": "20",
+      "⟦5⟧": "20",
+      "⟦6⟧": "20",
+      "⟦7⟧": "20"
+    },
+    "replacements": {
+      "⟦0⟧": "<em>",
+      "⟦1⟧": "</em>",
+      "⟦2⟧": "<em>",
+      "⟦3⟧": "</em>",
+      "⟦4⟧": "20",
+      "⟦5⟧": "20",
+      "⟦6⟧": "20",
+      "⟦7⟧": "20"
+    },
+    "source": "The ridge row deserves attention. For a fixed feature map and squared-error objective, the fit needs ⟦0⟧X′X⟦1⟧ and ⟦2⟧X′y⟦3⟧, together with the count and statistics for centering and scaling. A billion rows with ⟦4⟧ features reduce to a ⟦5⟧ × ⟦6⟧ matrix, a ⟦7⟧-element target vector, and a few additional sums. These statistics are enough to recover the full-data ridge solution in exact arithmetic; streaming changes the order of floating-point operations, so we check the numerical agreement below. They do not preserve everything in the dataset, or suffice for every model.",
+    "source_hash": "535c95ed5d1d1184840e6b61940adaeadb103a53682396e6b60d7c8a7166cabf"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block017": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "The price is discipline. Files must be sorted by time. Plain feature expressions must be local to a row or a timestamp. Anything that needs history has to be declared as state. We think this is the right trade, because it turns a hidden dependency on the past into a declared one with a known size.",
+    "source_hash": "59d67fd509479835c2a39c6e666c81fe4a41259d875d0694be0f694858c60b38"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block018": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Does the bound hold?",
+    "source_hash": "78975ee7fad47870755ac1ab0e56bd17e4466f118e5a186775cef04c9fa604ce"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block019": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "12",
+      "⟦1⟧": "20",
+      "⟦2⟧": "31",
+      "⟦3⟧": "<a href=\"#density\">",
+      "⟦4⟧": "</a>"
+    },
+    "replacements": {
+      "⟦0⟧": "12",
+      "⟦1⟧": "20",
+      "⟦2⟧": "31",
+      "⟦3⟧": "<a href=\"#density\">",
+      "⟦4⟧": "</a>"
+    },
+    "source": "We measured this on generated data: one mean-reverting series at four million rows per day, an exponential average, a five-minute forward target, and ridge regression over walk-forward folds. Each run was a fresh process on a ⟦0⟧-core, ⟦1⟧-thread machine with ⟦2⟧ GiB of RAM, and each began with its files out of the page cache, because data larger than RAM cannot all sit there. The control uses the same features, folds, and model, but materializes each source in memory instead of streaming it; it also omits the streaming prefetch wrapper. These runs include two fixes that the measurements themselves forced, which we describe ⟦3⟧below⟦4⟧.",
+    "source_hash": "4da68eba9fb13e266601f8a8173fb6d375cd52a121ddb8e0e372ec24bc069e10"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr0.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "20"
+    },
+    "replacements": {
+      "⟦0⟧": "20"
+    },
+    "source": "⟦0⟧ million",
+    "source_hash": "bb339e7b6196130b5c81c63dec07ca11e63bb94ceba65ca6f5cbf230cff2a805"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr0.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "205"
+    },
+    "replacements": {
+      "⟦0⟧": "205"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "4deedd16684389cf91da71d4675e64c71c383cc83d04c6907fd9469084805f7c"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr0.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "590"
+    },
+    "replacements": {
+      "⟦0⟧": "590"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "ae5d7dc84ff2bfdd4e95021405cd34a00a9a13588d45a2826c2712869ba781dd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr0.td3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1.5"
+    },
+    "replacements": {
+      "⟦0⟧": "1.5"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "148b345802ab16d53eca6066d4c3486995773db2c8d44488f4eb120feee7f59b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr0.td4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "25"
+    },
+    "replacements": {
+      "⟦0⟧": "25"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "9118653a598532aeaeb66779287cc8f86380a5f8f81edffe7321cc528b58661e"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr0.td5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "18"
+    },
+    "replacements": {
+      "⟦0⟧": "18"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "a105419aa8f22bd98e7b1b111cfc4fbe2475bfae3a2086ecaed0033356bfb1f0"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr1.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "40"
+    },
+    "replacements": {
+      "⟦0⟧": "40"
+    },
+    "source": "⟦0⟧ million",
+    "source_hash": "fcf71c458c29e61a0f7b8f2abdf022e79b197fa5b671e082b0bcd40acd469ed8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr1.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "409"
+    },
+    "replacements": {
+      "⟦0⟧": "409"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "a99de5e4165b26413b698607f589740feb8053f847af25335816beab908701e1"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr1.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "609"
+    },
+    "replacements": {
+      "⟦0⟧": "609"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "c23f79985e74a886cd3f2aeade64161aaefc4a4e69aaecae73fdeac277e6cc1d"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr1.td3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "2.4"
+    },
+    "replacements": {
+      "⟦0⟧": "2.4"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "bcf1af14efa2a4416db5decb0f58e47e6a3c2b0e402160a89ccd19ba6dbce2f2"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr1.td4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "47"
+    },
+    "replacements": {
+      "⟦0⟧": "47"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "8b54098f8db24781a51d91b546c72c92be6f64bd74cd18e1cd4923f308f6b5d0"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr1.td5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "37"
+    },
+    "replacements": {
+      "⟦0⟧": "37"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "297b3e10fa925f5eb51cc2482e4cf3b9431ae009c1bd1aacbccc09e9f14628c0"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr2.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "80"
+    },
+    "replacements": {
+      "⟦0⟧": "80"
+    },
+    "source": "⟦0⟧ million",
+    "source_hash": "31a04da08127ff9590318b63a2cab69a3bb10d49b73ef52513ec458e0abad8af"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr2.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "818"
+    },
+    "replacements": {
+      "⟦0⟧": "818"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "f902e95bd4cce44a73b24da1672d6692332ad57239aff217bd3e992544e4ad63"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr2.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "604"
+    },
+    "replacements": {
+      "⟦0⟧": "604"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "12ef6830118ecc4b999587645e31ae0017e5a9e6168075072baa4bde138439d2"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr2.td3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "4.1"
+    },
+    "replacements": {
+      "⟦0⟧": "4.1"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "c72bab51010771ececfbb594cf7bc6bd9108017eb3fa302a4a2efb8fc91a52cb"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr2.td4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "97"
+    },
+    "replacements": {
+      "⟦0⟧": "97"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "ae221ac708995c04ee05fac619abb8b178bb1e791881465ef8b794000e633e38"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr2.td5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "74"
+    },
+    "replacements": {
+      "⟦0⟧": "74"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "a71b3b700fa9f38e006a5123a8e24ad44a82600d12e9016cd47b5266f75a2858"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr3.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "120"
+    },
+    "replacements": {
+      "⟦0⟧": "120"
+    },
+    "source": "⟦0⟧ million",
+    "source_hash": "a4b4adff1151520c382990d73db1253fe8991301ed5c1b50d43a842be8c546fc"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr3.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1.2"
+    },
+    "replacements": {
+      "⟦0⟧": "1.2"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "3975eebdd87251bf0aa8b68a8ddabce95f40ab54a75c8322efa7783542558a9a"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr3.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "622"
+    },
+    "replacements": {
+      "⟦0⟧": "622"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "4652e830d06c4376e79919161c806d74bdbc485191de9a29dfca8437850c9b83"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr3.td3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "6.0"
+    },
+    "replacements": {
+      "⟦0⟧": "6.0"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "7277f5d9eaaeec9b37c41fe200a0209d525f0978755f4d8edfe2285dd8fe9c4f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr3.td4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "148"
+    },
+    "replacements": {
+      "⟦0⟧": "148"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "8837f570f30ef49aa8df9089d37248dbdf9955ca517ad61db1ce14a46d917520"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr3.td5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "107"
+    },
+    "replacements": {
+      "⟦0⟧": "107"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "30b170740c395d7a4f1e3e16df9deae510ffb1bda7116b07061d50efbf6b8501"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr4.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "240"
+    },
+    "replacements": {
+      "⟦0⟧": "240"
+    },
+    "source": "⟦0⟧ million",
+    "source_hash": "5b2eee921f41d9cb7c2f6350d329e966fdba021b842bba51293399e507bfa23e"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr4.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "2.4"
+    },
+    "replacements": {
+      "⟦0⟧": "2.4"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "bcf1af14efa2a4416db5decb0f58e47e6a3c2b0e402160a89ccd19ba6dbce2f2"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr4.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "623"
+    },
+    "replacements": {
+      "⟦0⟧": "623"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "8df52d4432e0bb16aaa31d0cca709411147e67bd1b064e1584e13070480a9b22"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr4.td3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "11.7"
+    },
+    "replacements": {
+      "⟦0⟧": "11.7"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "a71aeb38d9da56b17f8b25711a938f68009f1757caf62a7b7a296434615465a4"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr4.td4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "299"
+    },
+    "replacements": {
+      "⟦0⟧": "299"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "d1c756541afa6715260e9062ab037997d17ddb75e61ee2371267cff6109e91b3"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr4.td5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "217"
+    },
+    "replacements": {
+      "⟦0⟧": "217"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "8a7bd6543929159579fed274fe53dc9789e50052c1b4bf76dc17a7c6c38e1077"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr5.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "360"
+    },
+    "replacements": {
+      "⟦0⟧": "360"
+    },
+    "source": "⟦0⟧ million",
+    "source_hash": "304a502f8a31905098855e4bf5098416d2310f5ec97c07e5b0f9191522c776a2"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr5.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "3.6"
+    },
+    "replacements": {
+      "⟦0⟧": "3.6"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "f3ba7047195e1aff9a6837ac5ae32290861b4340fe25dbbe90af658f75abcc75"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr5.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "619"
+    },
+    "replacements": {
+      "⟦0⟧": "619"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "3557933e098e746b36f7146a3fb966bbb48eca5774144d415df07d53bb045a46"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr5.td3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "16.5"
+    },
+    "replacements": {
+      "⟦0⟧": "16.5"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "436d6c4e42549a3dee62935a6450610f2a2704bca5567f98939e280d3c4cf875"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr5.td4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "440"
+    },
+    "replacements": {
+      "⟦0⟧": "440"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "99d7e5bd7e062f238f8624f5d8c89bc86c573e1bdae762c99faba59dd3de8cbc"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.tbody1.tr5.td5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "331"
+    },
+    "replacements": {
+      "⟦0⟧": "331"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "368443a62d7815f9ac0556a01bc2fb422d0995030065b057bf676cafa6bd3b42"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.thead0.tr0.th0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Rows",
+    "source_hash": "e5aae85a16c9c85ad654d8a1396e8f6b983dc9bdd1c58b55b27e91d139164a8b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.thead0.tr0.th1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "On disk",
+    "source_hash": "d04a519a16ee3793b5dbe95cc0dbc3113740057f3a4d531deafe1e360d29509f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.thead0.tr0.th2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Streamed peak",
+    "source_hash": "064004e699d85e1e663f047856f6faea65574c9119a43d51e9938f8bf3cd4693"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.thead0.tr0.th3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Materialized peak",
+    "source_hash": "be984f93adf51f1d5b43af09e3544825bb6d0c3232f5a882c26d2c0efcb74cc8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.thead0.tr0.th4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Streamed time",
+    "source_hash": "9fa4ca2ac455505c54adb25be7950a68bc5342b04e5fea3dedf2700a51320474"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block020.thead0.tr0.th5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Materialized time",
+    "source_hash": "23c08827ae6b62eac5220642fc8be92e5c1c384716d2482668164009b7c2cb56"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block021": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "590",
+      "⟦10⟧": "100",
+      "⟦11⟧": "2",
+      "⟦12⟧": "10",
+      "⟦13⟧": "<sup>",
+      "⟦14⟧": "15",
+      "⟦15⟧": "</sup>",
+      "⟦16⟧": "1.3",
+      "⟦17⟧": "1.4",
+      "⟦1⟧": "619",
+      "⟦2⟧": "30",
+      "⟦3⟧": "586",
+      "⟦4⟧": "622",
+      "⟦5⟧": "60",
+      "⟦6⟧": "90",
+      "⟦7⟧": "623",
+      "⟦8⟧": "619",
+      "⟦9⟧": "4.5"
+    },
+    "replacements": {
+      "⟦0⟧": "590",
+      "⟦10⟧": "100",
+      "⟦11⟧": "2",
+      "⟦12⟧": "10",
+      "⟦13⟧": "<sup>",
+      "⟦14⟧": "15",
+      "⟦15⟧": "</sup>",
+      "⟦16⟧": "1.3",
+      "⟦17⟧": "1.4",
+      "⟦1⟧": "619",
+      "⟦2⟧": "30",
+      "⟦3⟧": "586",
+      "⟦4⟧": "622",
+      "⟦5⟧": "60",
+      "⟦6⟧": "90",
+      "⟦7⟧": "623",
+      "⟦8⟧": "619",
+      "⟦9⟧": "4.5"
+    },
+    "source": "While the data grow eighteenfold, the streamed peak moves from ⟦0⟧ to ⟦1⟧ MiB. Five runs of the ⟦2⟧-date job peaked between ⟦3⟧ and ⟦4⟧ MiB, and the ⟦5⟧- and ⟦6⟧-date runs reached ⟦7⟧ and ⟦8⟧ MiB, so that movement is no larger than the spread between repeats of one job. The materialized peak climbs by about ⟦9⟧ GiB per ⟦10⟧ million rows. The two modes agree on test R² to within ⟦11⟧ × ⟦12⟧⟦13⟧−⟦14⟧⟦15⟧ at every size. Streaming pays in time, taking ⟦16⟧ to ⟦17⟧ times as long, because each window is read and computed separately.",
+    "source_hash": "b08adb8f09f56950ae6e25c8ffb04c67f8127d5abd716840a7d9ca9f33a177da"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block022.figcaption1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Same features, folds, and model, with test scores agreeing to floating-point precision. The difference is how the data reach the model.",
+    "source_hash": "915849dd1bf229e51c65ca3a7d1aa6a94d0385a8602564c752d4d3198153c9d1"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block023": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "30",
+      "⟦1⟧": "120",
+      "⟦2⟧": "1",
+      "⟦3⟧": "148",
+      "⟦4⟧": "586",
+      "⟦5⟧": "21",
+      "⟦6⟧": "550",
+      "⟦7⟧": "563",
+      "⟦8⟧": "550"
+    },
+    "replacements": {
+      "⟦0⟧": "30",
+      "⟦1⟧": "120",
+      "⟦2⟧": "1",
+      "⟦3⟧": "148",
+      "⟦4⟧": "586",
+      "⟦5⟧": "21",
+      "⟦6⟧": "550",
+      "⟦7⟧": "563",
+      "⟦8⟧": "550"
+    },
+    "source": "A measured peak does not guarantee that the next run will fit, so we also tested against a hard limit. We ran both modes on ⟦0⟧ days of data, ⟦1⟧ million rows, under a ⟦2⟧ GiB cgroup limit with swap disabled. The streamed run finished in ⟦3⟧ seconds, peaking at ⟦4⟧ MiB. The materialized run looked healthier for most of its life: for ⟦5⟧ seconds it never passed ⟦6⟧ MiB, while the streamed run touched ⟦7⟧ MiB over the same stretch. Then it went from ⟦8⟧ MiB to the limit in under half a second, and the kernel killed it a second later. The early RSS trace alone gave no warning of that allocation.",
+    "source_hash": "147d150573eff96dbf98527301db554551f4ba2be96b1d93acfc14d9ae3cae18"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block024.figcaption1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "Python"
+    },
+    "replacements": {
+      "⟦0⟧": "Python"
+    },
+    "source": "RSS of each ⟦0⟧ process, sampled five times a second. RSS also counts mapped files that the limit may not charge to the process, so it can sit slightly above the line.",
+    "source_hash": "8a943786c0f259cf97fd7a2edcb883cdc8f090d82ac6b17fcadd9e708b737895"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block025": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "100",
+      "⟦1⟧": "9.8",
+      "⟦2⟧": "22",
+      "⟦3⟧": "701",
+      "⟦4⟧": "695",
+      "⟦5⟧": "90",
+      "⟦6⟧": "199",
+      "⟦7⟧": "45"
+    },
+    "replacements": {
+      "⟦0⟧": "100",
+      "⟦1⟧": "9.8",
+      "⟦2⟧": "22",
+      "⟦3⟧": "701",
+      "⟦4⟧": "695",
+      "⟦5⟧": "90",
+      "⟦6⟧": "199",
+      "⟦7⟧": "45"
+    },
+    "source": "The same limit held for a billion rows, at ten million rows per date over ⟦0⟧ dates, ⟦1⟧ GiB of compressed Parquet. Two runs each finished in under ⟦2⟧ minutes, peaking at ⟦3⟧ and ⟦4⟧ MiB. That is about ⟦5⟧ MiB above ten dates at the same density. The extra height sits in the same two stretches of both runs and then drains away, so it is not accumulation, but we have not traced it. The test fold alone is ⟦6⟧ million rows. Extrapolating the materialized line puts the same job at about ⟦7⟧ GiB, more memory than the machine has.",
+    "source_hash": "e5afe70ead687804d58acfc5cf6bdb262b012d23b42d6d937a1a4d9e8d89379f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block026": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "40",
+      "⟦1⟧": "10",
+      "⟦2⟧": "<sup>",
+      "⟦3⟧": "15",
+      "⟦4⟧": "</sup>"
+    },
+    "replacements": {
+      "⟦0⟧": "40",
+      "⟦1⟧": "10",
+      "⟦2⟧": "<sup>",
+      "⟦3⟧": "15",
+      "⟦4⟧": "</sup>"
+    },
+    "source": "Even when memory stays flat with dataset size, the peak still depends on what you choose. Batch size moves it most, and it trades memory against time. Each row below is the same ⟦0⟧-million-row job, with the prefetch budget raised to fit the largest batches, and test R² agrees across all of them to within ⟦1⟧⟦2⟧−⟦3⟧⟦4⟧.",
+    "source_hash": "cfb03525e6aff7a24f40bef8a512b9f0b587094779e2c53b6c63037b84163abd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr0.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "453"
+    },
+    "replacements": {
+      "⟦0⟧": "453"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "c4ef2f3c140a503a28590788a5a71b614949287f102f5023addda233a90ab3bb"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr0.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "120"
+    },
+    "replacements": {
+      "⟦0⟧": "120"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "9fdfd528f6980bf7808fc0582396acdff57b460d939781d582f121523156c172"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr1.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "509"
+    },
+    "replacements": {
+      "⟦0⟧": "509"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "d3379dddc8cf3ef91565b67313cfe8704add98132aed29a9cc09b2c1f2b0210f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr1.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "79"
+    },
+    "replacements": {
+      "⟦0⟧": "79"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "2e072d4bc1bf90b60f16f61703e959f07b177dca9eb32c0f59e17a51b4511a61"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr2.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "592"
+    },
+    "replacements": {
+      "⟦0⟧": "592"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "99614cfdd2b8a81f0a59d3098f115438c345a50629b5af6546c453d901ce3e95"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr2.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "47"
+    },
+    "replacements": {
+      "⟦0⟧": "47"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "8b54098f8db24781a51d91b546c72c92be6f64bd74cd18e1cd4923f308f6b5d0"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr3.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "671"
+    },
+    "replacements": {
+      "⟦0⟧": "671"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "b33111b9d4552153e2aea93490641e135865ebd5a9aaa6616e8e0773801c4d67"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr3.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "35"
+    },
+    "replacements": {
+      "⟦0⟧": "35"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "2392ed3ba9a566218f3599109dfb1d18eac968dd5a0d7b9bf2af8cefec97c5bf"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr4.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "863"
+    },
+    "replacements": {
+      "⟦0⟧": "863"
+    },
+    "source": "⟦0⟧ MiB",
+    "source_hash": "42d4095de934c9fd0fe80d4ba65d1a9abed85500bdc875712a1af5e85c5df37f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr4.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "28"
+    },
+    "replacements": {
+      "⟦0⟧": "28"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "bc0f7d1836ed52d8bd4acc3f88fc50888bb9495778b343bb8905cd916f717001"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr5.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1.1"
+    },
+    "replacements": {
+      "⟦0⟧": "1.1"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "eccd1cf404633d057b462ab61ffa351c0b63f05df263e8df1d113e6dcb78d95a"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr5.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "25"
+    },
+    "replacements": {
+      "⟦0⟧": "25"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "9118653a598532aeaeb66779287cc8f86380a5f8f81edffe7321cc528b58661e"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr6.td1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1.6"
+    },
+    "replacements": {
+      "⟦0⟧": "1.6"
+    },
+    "source": "⟦0⟧ GiB",
+    "source_hash": "5787e8242d84a2e442728cef116af769dbdd012e323f3449cb307426b2b686b8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.tbody1.tr6.td2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "24"
+    },
+    "replacements": {
+      "⟦0⟧": "24"
+    },
+    "source": "⟦0⟧ s",
+    "source_hash": "d933d3fdf1159eefc62a17ec5de84455395f19b74e9f0461ac33782fb5906fb4"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.thead0.tr0.th0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Batch, rows",
+    "source_hash": "a350b8d521d435457e3c9b6278865e81f65e351a97da385fbe72396c74076bab"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.thead0.tr0.th1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak",
+    "source_hash": "1801d9dcca565c6e9cb28daba35ba7826f0095384abcecb8ef17fb463a9020ac"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block027.thead0.tr0.th2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Time",
+    "source_hash": "d9d686c305c694764d3d6ae76aba76367a18200d455b258a19a0fdf85938a5bf"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block028": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "557",
+      "⟦10⟧": "16",
+      "⟦11⟧": "1.9",
+      "⟦12⟧": "1",
+      "⟦1⟧": "615",
+      "⟦2⟧": "718",
+      "⟦3⟧": "825",
+      "⟦4⟧": "557",
+      "⟦5⟧": "620",
+      "⟦6⟧": "16",
+      "⟦7⟧": "1",
+      "⟦8⟧": "300",
+      "⟦9⟧": "554"
+    },
+    "replacements": {
+      "⟦0⟧": "557",
+      "⟦10⟧": "16",
+      "⟦11⟧": "1.9",
+      "⟦12⟧": "1",
+      "⟦1⟧": "615",
+      "⟦2⟧": "718",
+      "⟦3⟧": "825",
+      "⟦4⟧": "557",
+      "⟦5⟧": "620",
+      "⟦6⟧": "16",
+      "⟦7⟧": "1",
+      "⟦8⟧": "300",
+      "⟦9⟧": "554"
+    },
+    "source": "Workers add memory too: ⟦0⟧ MiB with one, ⟦1⟧ with two, ⟦2⟧ with four, and ⟦3⟧ with eight. The prefetch budget barely matters in these runs, with peaks of ⟦4⟧ to ⟦5⟧ MiB from a ⟦6⟧ MiB budget to a ⟦7⟧ GiB one, because ridge empties the queue as fast as the workers fill it. With a slow consumer it binds, as it should: holding each batch for ⟦8⟧ ms, the peak goes from ⟦9⟧ MiB at a ⟦10⟧ MiB budget to ⟦11⟧ GiB at a ⟦12⟧ GiB budget.",
+    "source_hash": "8008d07a9cb6028e6d2f1df4b4335e3ac8af13bd0400c30691827aad25f9284a"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block029": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "A real dataset: six-hour temperature forecasts",
+    "source_hash": "5818d477bf099f92cd2ed0e70fd026e83679bb17e9a8498a54b126213367db8f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block030": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "420,223"
+    },
+    "replacements": {
+      "⟦0⟧": "420,223"
+    },
+    "source": "Generated data let us test memory scaling under controlled conditions. They do not establish that the same pipeline handles real observations correctly. For that, we use the Jena weather archive: eight years of fourteen measurements every ten minutes from one station, ⟦0⟧ rows in all. Memory is not the point here, because the data fit comfortably in RAM. That is exactly what makes them useful: we can compare streaming with a full pass.",
+    "source_hash": "9cf5f9e21ead59501f4398369ddaf2fdc782abe0c570f8cae358510ffdb349f5"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block031": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "18",
+      "⟦1⟧": "2013",
+      "⟦2⟧": "2014",
+      "⟦3⟧": "2009",
+      "⟦4⟧": "2014",
+      "⟦5⟧": "2015",
+      "⟦6⟧": "2016"
+    },
+    "replacements": {
+      "⟦0⟧": "18",
+      "⟦1⟧": "2013",
+      "⟦2⟧": "2014",
+      "⟦3⟧": "2009",
+      "⟦4⟧": "2014",
+      "⟦5⟧": "2015",
+      "⟦6⟧": "2016"
+    },
+    "source": "The task is to forecast the temperature change over the next six hours, from every full hour. The ⟦0⟧ features include wind components, calendar terms, differences against earlier observations, and exponential averages of temperature and pressure. A label requires an observation at exactly six hours ahead; across a gap it is missing rather than borrowed from a nearby reading. Folds follow the calendar. Regularization is chosen on ⟦1⟧ and ⟦2⟧, the model is refitted on ⟦3⟧–⟦4⟧, and ⟦5⟧–⟦6⟧ form the held-out test period. The diagnostics below reuse that period to investigate errors; model settings are selected on the validation folds.",
+    "source_hash": "91a05f6b88d1ea66ea92f93edbdfa01c792900633038d6c44aa268e6aca4ca4b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block032": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "5,000",
+      "⟦10⟧": "<strong>",
+      "⟦11⟧": "10",
+      "⟦12⟧": "<sup>",
+      "⟦13⟧": "5",
+      "⟦14⟧": "</sup>",
+      "⟦15⟧": "</strong>",
+      "⟦1⟧": "20,000",
+      "⟦2⟧": "17,377",
+      "⟦3⟧": "<strong>",
+      "⟦4⟧": "10",
+      "⟦5⟧": "<sup>",
+      "⟦6⟧": "11",
+      "⟦7⟧": "</sup>",
+      "⟦8⟧": "</strong>",
+      "⟦9⟧": "17,377"
+    },
+    "replacements": {
+      "⟦0⟧": "5,000",
+      "⟦10⟧": "<strong>",
+      "⟦11⟧": "10",
+      "⟦12⟧": "<sup>",
+      "⟦13⟧": "5",
+      "⟦14⟧": "</sup>",
+      "⟦15⟧": "</strong>",
+      "⟦1⟧": "20,000",
+      "⟦2⟧": "17,377",
+      "⟦3⟧": "<strong>",
+      "⟦4⟧": "10",
+      "⟦5⟧": "<sup>",
+      "⟦6⟧": "11",
+      "⟦7⟧": "</sup>",
+      "⟦8⟧": "</strong>",
+      "⟦9⟧": "17,377"
+    },
+    "source": "We start with the test that matters most for this note. We fitted ridge with batches of ⟦0⟧ rows, with batches of ⟦1⟧ rows, and with one batch per year. Across all ⟦2⟧ test forecasts, the three runs agree to better than ⟦3⟧⟦4⟧⟦5⟧−⟦6⟧⟦7⟧ °C⟦8⟧. We then rewrote the whole pipeline without GardenPipe, as one in-memory pass: features, labels, folds, scaling, and solve. It selects the same ⟦9⟧ issue times, and its forecasts match the streamed ones to better than ⟦10⟧⟦11⟧⟦12⟧−⟦13⟧⟦14⟧ °C⟦15⟧. Streaming did not change the answer.",
+    "source_hash": "ea3ac6cdbaa9e494304026cd90c2d47c9c5847f7ba474db2d2fc5de2a46cf3d1"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.tbody1.tr0.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Persistence",
+    "source_hash": "0b45fac81061bfdfef27093f471490c6e1ac5c612d67d546281c63a88bc038f0"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.tbody1.tr1.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Daily persistence",
+    "source_hash": "4a544f6bfb7e37594db485e1a8cc0bf694cda774eaaef0da0919eac2761a53ee"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.tbody1.tr2.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Ridge, current observations and calendar features",
+    "source_hash": "7db7418ec0e10857a5c96fa862a642f4c88394b0a5bb1bf92873dba7ebfda7fa"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.tbody1.tr3.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "18"
+    },
+    "replacements": {
+      "⟦0⟧": "18"
+    },
+    "source": "Ridge, all ⟦0⟧ features",
+    "source_hash": "1fec1b356ebeaf69ea5b741c9b539598a6ee342b97dce663e92d487ae0296717"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.thead0.tr0.th0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Forecast",
+    "source_hash": "d3111931f9fe2274970232efae5cd909ba5bf234c45c2ec7c03af64e62cb4a90"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.thead0.tr0.th1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "MAE, °C",
+    "source_hash": "78eb2582629d1380958c1b94aa3ea528d1d40f78235e25fd89908badf8f9bb52"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.thead0.tr0.th2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "RMSE, °C",
+    "source_hash": "ae133cfdf85a50dc38cd6ca30032e2bec54f7e19f1c6de791025e51f3e421d85"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block033.thead0.tr0.th3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "MAE skill",
+    "source_hash": "81483b6e87861114385ddcb857805f698d3e8500a54afe1ba93dc4e511ae61d4"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block034": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Persistence assumes the temperature will not change. Daily persistence uses the temperature at the target hour one day earlier. Skill is the reduction in absolute error relative to persistence. On these numbers, ridge cuts the error of the naive forecast nearly in half.",
+    "source_hash": "0906a08a2f16cd9815ea106f25cb48ef78ccb75743e554aabfb53a00979c9aef"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block035.figcaption1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "The two weeks were fixed in advance. Each point is a forecast issued six hours earlier.",
+    "source_hash": "88674411bfa90914827c284a8a13852a7f7922e72489022fcf066850e519ec1b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block036": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "How good is the fit?",
+    "source_hash": "3f99c7fec5f014583e8edf60b2519e51b40eae50158f35ea21bb7c95dcc84f17"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block037": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "0.92",
+      "⟦2⟧": "</strong>",
+      "⟦3⟧": "0.71",
+      "⟦4⟧": "<strong>",
+      "⟦5⟧": "0.74",
+      "⟦6⟧": "</strong>"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "0.92",
+      "⟦2⟧": "</strong>",
+      "⟦3⟧": "0.71",
+      "⟦4⟧": "<strong>",
+      "⟦5⟧": "0.74",
+      "⟦6⟧": "</strong>"
+    },
+    "source": "Start with the flattering number. R² on temperature itself is ⟦0⟧⟦1⟧⟦2⟧, but that says little, because persistence already reaches ⟦3⟧. The honest target is the six-hour change, where R² is ⟦4⟧⟦5⟧⟦6⟧.",
+    "source_hash": "5bac0e859c29e26c3730efa416de5524acfb37333353616be2c708a03139e6e1"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block038": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "2.20",
+      "⟦10⟧": "1.77",
+      "⟦11⟧": "44",
+      "⟦12⟧": "51",
+      "⟦1⟧": "2.21",
+      "⟦2⟧": "2.05",
+      "⟦3⟧": "2.37",
+      "⟦4⟧": "0.01",
+      "⟦5⟧": "0.1",
+      "⟦6⟧": "1,000",
+      "⟦7⟧": "1.00",
+      "⟦8⟧": "95",
+      "⟦9⟧": "1.64"
+    },
+    "replacements": {
+      "⟦0⟧": "2.20",
+      "⟦10⟧": "1.77",
+      "⟦11⟧": "44",
+      "⟦12⟧": "51",
+      "⟦1⟧": "2.21",
+      "⟦2⟧": "2.05",
+      "⟦3⟧": "2.37",
+      "⟦4⟧": "0.01",
+      "⟦5⟧": "0.1",
+      "⟦6⟧": "1,000",
+      "⟦7⟧": "1.00",
+      "⟦8⟧": "95",
+      "⟦9⟧": "1.64"
+    },
+    "source": "By the standard checks, the model behaves well. RMSE is ⟦0⟧ °C on the training years and ⟦1⟧ °C on the test years, and both test years sit inside the ⟦2⟧–⟦3⟧ °C spread of the training years. Regularization hardly matters: validation RMSE moves by less than ⟦4⟧ °C between α = ⟦5⟧ and α = ⟦6⟧. Regressing the observed change on the forecast gives a slope of ⟦7⟧. A weekly block bootstrap gives ⟦8⟧% intervals of ⟦9⟧–⟦10⟧ °C for test MAE and ⟦11⟧–⟦12⟧% for skill.",
+    "source_hash": "04a27b0160f06e0012edc017eedcd9c402815a88ee6e2d86ff3178e296977b97"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block039": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "0.86",
+      "⟦1⟧": "0.49",
+      "⟦2⟧": "<strong>",
+      "⟦3⟧": "0.01",
+      "⟦4⟧": "</strong>"
+    },
+    "replacements": {
+      "⟦0⟧": "0.86",
+      "⟦1⟧": "0.49",
+      "⟦2⟧": "<strong>",
+      "⟦3⟧": "0.01",
+      "⟦4⟧": "</strong>"
+    },
+    "source": "The residual autocorrelation is reassuring at first. Neighboring six-hour forecasts share most of their window, so errors correlate at ⟦0⟧ after one hour and ⟦1⟧ after three. At six hours, once the windows no longer overlap, the correlation falls to ⟦2⟧⟦3⟧⟦4⟧. That gives little evidence of a linear relationship at this lag. It does not rule out nonlinear dependence or errors predictable from other inputs.",
+    "source_hash": "4b83c566360f14387f4cdb7ab4e524826fca84a2365424daed5c37f89f6771fc"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block040": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "07",
+      "⟦10⟧": "1",
+      "⟦11⟧": "12",
+      "⟦1⟧": "00",
+      "⟦2⟧": "1",
+      "⟦3⟧": "2015",
+      "⟦4⟧": "22.2",
+      "⟦5⟧": "13",
+      "⟦6⟧": "00",
+      "⟦7⟧": "10.3",
+      "⟦8⟧": "68",
+      "⟦9⟧": "81"
+    },
+    "replacements": {
+      "⟦0⟧": "07",
+      "⟦10⟧": "1",
+      "⟦11⟧": "12",
+      "⟦1⟧": "00",
+      "⟦2⟧": "1",
+      "⟦3⟧": "2015",
+      "⟦4⟧": "22.2",
+      "⟦5⟧": "13",
+      "⟦6⟧": "00",
+      "⟦7⟧": "10.3",
+      "⟦8⟧": "68",
+      "⟦9⟧": "81"
+    },
+    "source": "The largest miss coincides with a sharp weather change. The observations show what the model missed, but not whether one station could have predicted it. The worst forecast in the two test years was issued at ⟦0⟧:⟦1⟧ on ⟦2⟧ June ⟦3⟧. The model expected ⟦4⟧ °C at ⟦5⟧:⟦6⟧, and the station recorded ⟦7⟧ °C. Humidity was ⟦8⟧% when the forecast was issued and ⟦9⟧% an hour later, and the temperature fell through a morning that normally warms. The worst ⟦10⟧% of hours hold ⟦11⟧% of the squared error.",
+    "source_hash": "47fe737b8fdf66cd9a18804ab4cca130dfc863b4c07311b4ccb1674be97017ed"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block041": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "5",
+      "⟦10⟧": "2016",
+      "⟦1⟧": "7.3",
+      "⟦2⟧": "8.7",
+      "⟦3⟧": "2.1",
+      "⟦4⟧": "1.4",
+      "⟦5⟧": "288",
+      "⟦6⟧": "<strong>",
+      "⟦7⟧": "0.81",
+      "⟦8⟧": "</strong>",
+      "⟦9⟧": "2015"
+    },
+    "replacements": {
+      "⟦0⟧": "5",
+      "⟦10⟧": "2016",
+      "⟦1⟧": "7.3",
+      "⟦2⟧": "8.7",
+      "⟦3⟧": "2.1",
+      "⟦4⟧": "1.4",
+      "⟦5⟧": "288",
+      "⟦6⟧": "<strong>",
+      "⟦7⟧": "0.81",
+      "⟦8⟧": "</strong>",
+      "⟦9⟧": "2015"
+    },
+    "source": "So far, this reads like a good model. It is not quite one. In the ⟦0⟧% of hours where it forecasts the strongest warming, the model expects ⟦1⟧ °C and the station records ⟦2⟧ °C. Mean error by month and issue hour shows more: forecasts issued on August mornings run up to ⟦3⟧ °C too cold, and those issued on December afternoons up to ⟦4⟧ °C too warm. With ⟦5⟧ cells, some large means are expected by chance. But the maps correlate at ⟦6⟧⟦7⟧⟦8⟧ between ⟦9⟧ and ⟦10⟧, evidence of a recurring pattern rather than just isolated noisy cells.",
+    "source_hash": "85a77ee129ed80ba0f3a92a85bfa4cf8a5befc09abecb8e92a4413d531bcbcd2"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block042.figcaption1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "60",
+      "⟦1⟧": "2015",
+      "⟦2⟧": "2016",
+      "⟦3⟧": "0.81",
+      "⟦4⟧": "0.11"
+    },
+    "replacements": {
+      "⟦0⟧": "60",
+      "⟦1⟧": "2015",
+      "⟦2⟧": "2016",
+      "⟦3⟧": "0.81",
+      "⟦4⟧": "0.11"
+    },
+    "source": "Each cell averages about ⟦0⟧ forecasts from ⟦1⟧–⟦2⟧. The left pattern repeats between the two years, with a correlation of ⟦3⟧. The right pattern barely does, at ⟦4⟧.",
+    "source_hash": "ed0e5a6c8a07b5d4b50c8d9df617093a85b02192f32c58c5a26ebb5138e39ad7"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block043": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "1.33",
+      "⟦2⟧": "</strong>",
+      "⟦3⟧": "22",
+      "⟦4⟧": "95",
+      "⟦5⟧": "20.1",
+      "⟦6⟧": "23.4",
+      "⟦7⟧": "1.64"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "1.33",
+      "⟦2⟧": "</strong>",
+      "⟦3⟧": "22",
+      "⟦4⟧": "95",
+      "⟦5⟧": "20.1",
+      "⟦6⟧": "23.4",
+      "⟦7⟧": "1.64"
+    },
+    "source": "The direct test is to fit a more flexible model on the same inputs, folds, and test rows. Gradient boosting, selected on the validation folds, reaches an MAE of ⟦0⟧⟦1⟧ °C⟦2⟧. That is ⟦3⟧% lower than ridge (⟦4⟧% interval ⟦5⟧–⟦6⟧%), and it is lower in every month and at every issue hour. Adding season-by-hour terms to ridge helps only a little, to ⟦7⟧ °C, so the missing structure is not one interaction.",
+    "source_hash": "7986e96150d0413093fe9b77fc33e7218029738b500aafc28d1656d05b164fbe"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block044": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "This is the main lesson of the exercise. The aggregate checks looked reassuring, yet a more flexible model reduced MAE by more than a fifth on the same inputs. The train–test gap, calibration slope, and residual autocorrelation each check a different aspect of the fit. They do not tell us whether the model has captured the useful structure in the inputs. The repeatable conditional bias and the improvement from boosting make the stronger case: ridge is underfitting this task.",
+    "source_hash": "7a9f0a63b7eb317bb378f93604fb8165180ddee6387002f1bf313fce7ab6e111"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block045": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Spend memory on width, not length",
+    "source_hash": "d62a182d3d29a899d24ae13b3896c7da734bff12c91ed997f0a9b65692806757"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block046": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "46",
+      "⟦1⟧": "17",
+      "⟦2⟧": "21",
+      "⟦3⟧": "1.4",
+      "⟦4⟧": "1.5",
+      "⟦5⟧": "39",
+      "⟦6⟧": "2",
+      "⟦7⟧": "40",
+      "⟦8⟧": "1.8",
+      "⟦9⟧": "1"
+    },
+    "replacements": {
+      "⟦0⟧": "46",
+      "⟦1⟧": "17",
+      "⟦2⟧": "21",
+      "⟦3⟧": "1.4",
+      "⟦4⟧": "1.5",
+      "⟦5⟧": "39",
+      "⟦6⟧": "2",
+      "⟦7⟧": "40",
+      "⟦8⟧": "1.8",
+      "⟦9⟧": "1"
+    },
+    "source": "There is an uncomfortable detail in that result. The most accurate model so far still uses memory that grows with the rows. In-core gradient boosting holds a quantized copy of the rows, about ⟦0⟧ bytes per row on the generated data. XGBoost's external-memory mode saved ⟦1⟧–⟦2⟧% of the peak at ⟦3⟧ to ⟦4⟧ times the time, and it still grew by ⟦5⟧ bytes per row. Under a ⟦6⟧ GiB limit on ⟦7⟧ million rows, the in-core run was killed and the external one finished at ⟦8⟧ GiB. Under ⟦9⟧ GiB, both were killed.",
+    "source_hash": "e1a32d70ef497684a16501675d814ac8011d696286ad8838b70cae3a592e5a7b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block047": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "18",
+      "⟦1⟧": "<a href=\"https://papers.nips.cc/paper/3182-random-features-for-large-scale-kernel-machines\">",
+      "⟦2⟧": "</a>",
+      "⟦3⟧": "<em>",
+      "⟦4⟧": "</em>"
+    },
+    "replacements": {
+      "⟦0⟧": "18",
+      "⟦1⟧": "<a href=\"https://papers.nips.cc/paper/3182-random-features-for-large-scale-kernel-machines\">",
+      "⟦2⟧": "</a>",
+      "⟦3⟧": "<em>",
+      "⟦4⟧": "</em>"
+    },
+    "source": "Ridge offers another route, because its state grows with the number of features, not the number of rows. That suggests spending memory on width instead of length. We project the ⟦0⟧ standardized inputs onto random directions, add random phases, and take cosines, then append those features to the original inputs. These are ⟦1⟧random Fourier features⟦2⟧, and they approximate a Gaussian kernel; here the original inputs also retain a linear component. However many rows pass through, ⟦3⟧X′X⟦4⟧ stays the same size.",
+    "source_hash": "7478e765bd98df58c52c35777ba7de5cedcc1b6923ea494f45e2322c23e08ef9"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.tbody1.tr0.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "18"
+    },
+    "replacements": {
+      "⟦0⟧": "18"
+    },
+    "source": "Ridge, ⟦0⟧ features",
+    "source_hash": "54bdb4c28935193e0a6961e7bff24f833c1598ef546e732b086b37e1e1249f5e"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.tbody1.tr1.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "500"
+    },
+    "replacements": {
+      "⟦0⟧": "500"
+    },
+    "source": "Ridge, ⟦0⟧ random features",
+    "source_hash": "65bdca007772ecceba701000307d3538229466bf9fe71a203d99a64f56f365f4"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.tbody1.tr2.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "2,000"
+    },
+    "replacements": {
+      "⟦0⟧": "2,000"
+    },
+    "source": "Ridge, ⟦0⟧ random features",
+    "source_hash": "420d42b18d22fd1414a5c850be2c9b729ed4dcc78176d5ce54b909e88dbe1105"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.tbody1.tr3.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "4,000"
+    },
+    "replacements": {
+      "⟦0⟧": "4,000"
+    },
+    "source": "Ridge, ⟦0⟧ random features",
+    "source_hash": "9b8f66dc5f3135df8d9b2aad642c5eff52bf436ab3fe2e67eb64929248263d7e"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.tbody1.tr4.td0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Gradient boosting",
+    "source_hash": "d95e9e97c882ea68d7a5c4bdb9e7b10c812f98fd707bece21ee4f4b742235ba8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.thead0.tr0.th0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Model",
+    "source_hash": "4a02341bdece10e4ea42ef01cb868127440836ea13abd684fa2ecf58602cca36"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.thead0.tr0.th1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Test MAE, °C",
+    "source_hash": "978f32741f6054b007467573c6b176054e8b3acee5a1d682d1a633e9f68d1366"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.thead0.tr0.th2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Test RMSE, °C",
+    "source_hash": "d50e498bc60709a68584553da599009afe5f370a4dc536a66151915b0436bffd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.thead0.tr0.th3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Peak RSS, MiB",
+    "source_hash": "12d01369596b114408450b1cb5fbca08eb83905c2ba7be395e82766d932d4315"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block048.thead0.tr0.th4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Time, s",
+    "source_hash": "033effb1b40d2cbfddd2745ba8298410b5df8979cb8bba9c4936e74c9a11c54d"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block049": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "2,000",
+      "⟦10⟧": "31",
+      "⟦1⟧": "2",
+      "⟦2⟧": "4,000",
+      "⟦3⟧": "1",
+      "⟦4⟧": "1.35",
+      "⟦5⟧": "1.37",
+      "⟦6⟧": "2,000",
+      "⟦7⟧": "0.11",
+      "⟦8⟧": "<em>",
+      "⟦9⟧": "</em>"
+    },
+    "replacements": {
+      "⟦0⟧": "2,000",
+      "⟦10⟧": "31",
+      "⟦1⟧": "2",
+      "⟦2⟧": "4,000",
+      "⟦3⟧": "1",
+      "⟦4⟧": "1.35",
+      "⟦5⟧": "1.37",
+      "⟦6⟧": "2,000",
+      "⟦7⟧": "0.11",
+      "⟦8⟧": "<em>",
+      "⟦9⟧": "</em>"
+    },
+    "source": "With ⟦0⟧ features, streamed through the same pipeline, ridge comes within about ⟦1⟧% of gradient boosting, and with ⟦2⟧ within about ⟦3⟧%. Four random seeds give MAEs from ⟦4⟧ to ⟦5⟧ °C at ⟦6⟧ features. The month-by-hour pattern almost disappears, with its correlation between years falling to ⟦7⟧, and the ⟦8⟧X′X⟦9⟧ matrix takes ⟦10⟧ MiB, whether a thousand rows pass through or a billion.",
+    "source_hash": "cb3eb05e925e01b34b727e1498eb0eb4e57f10e43cfbc28a03cc1e850356033b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block050.figcaption1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<em>",
+      "⟦1⟧": "</em>"
+    },
+    "replacements": {
+      "⟦0⟧": "<em>",
+      "⟦1⟧": "</em>"
+    },
+    "source": "Labels give the size of the ⟦0⟧X′X⟦1⟧ matrix, which does not depend on the number of rows.",
+    "source_hash": "9917ebcfe607507502511bad3912046644bd1fc795edb2e6cfd453ff55c57edd"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block051": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "2,000",
+      "⟦1⟧": "210",
+      "⟦2⟧": "1.32"
+    },
+    "replacements": {
+      "⟦0⟧": "2,000",
+      "⟦1⟧": "210",
+      "⟦2⟧": "1.32"
+    },
+    "source": "We do not claim that random features generally keep up with boosting. This is one small dataset, and we compared only two kernel widths, on the validation folds. The cost also moves, as it should: with ⟦0⟧ features, fitting took three times as long, the peak rose by about ⟦1⟧ MiB, and each row updates a matrix of about four million entries. The working state grows with the width, which we chose before the run; total computation still grows with the rows. As an exploratory check on the same test period, averaging the two models gives an MAE of ⟦2⟧ °C, suggesting that their errors are partly complementary.",
+    "source_hash": "3400f4608345d4d2035120bd5047e7cd1e77748933ef23280dc8f58a52a265d9"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block052": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "What the bound does not cover",
+    "source_hash": "8113dda1bc1a50223afd6d66bf50f847c4135890d87a69358511cdecd88bdd81"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block053": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "\"Arbitrarily large\" means that the total row count need not determine the resident working set. It is a property of a chosen execution path and fixed-size state, not a promise that every GardenPipe configuration fits a specified total-RAM limit. The measurements above support it for the single-source ridge path under the stated settings. The conditions matter:",
+    "source_hash": "f767fc319364e7f13b412b1dc02df1ef9ae67f2af676d6e3cf8978dcef2e94f5"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li0": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "540"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "540"
+    },
+    "source": "⟦0⟧Look-ahead is counted in rows.⟦1⟧ A horizon in minutes holds more rows as the data get denser, at about ⟦2⟧ bytes per row here. With one source, it is the one term that still grows with rows per date.",
+    "source_hash": "cafe210d9b45fa79035715c2f72329782ed4fbc97598915d0be47676da60c3a5"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "source": "⟦0⟧One timestamp is indivisible.⟦1⟧ A window never splits a timestamp, so a burst of rows at one time makes a larger batch.",
+    "source_hash": "b84b030892ea4d5396093f383eb812c2db1b6aa3cba07bd2d94850ecf6643724"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li2": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "source": "⟦0⟧A date without windows is a unit of its own.⟦1⟧ With no target or front pad, the streaming scan can hold most of a date, so very large dates should be split into smaller files.",
+    "source_hash": "3c101e0cf3828028278208077a5fd40a87f2b713dea60669609cb79f71e93cd3"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li3": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "45",
+      "⟦3⟧": "1.4"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "45",
+      "⟦3⟧": "1.4"
+    },
+    "source": "⟦0⟧The budget counts batches.⟦1⟧ Reader and allocator buffers sit outside it, and file layout matters: larger Parquet row groups raised the peak by up to ⟦2⟧% in the multi-source tests. With a slow consumer, each MiB of budget added about ⟦3⟧ MiB to the peak, so leave a margin.",
+    "source_hash": "6e112a5c0db793dc8d3b214c0fe6ac0259d386358677137d4c68043d9065a964"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li4": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "source": "⟦0⟧Convenience spends the budget.⟦1⟧ Keeping every prediction, caching arrays across trials, or using a non-streaming adapter all trade the bound for speed or ease.",
+    "source_hash": "8a21387557a16dc9756c89697da76165f7c793ef0231b060660cebf55c8fe5da"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li5": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "5,000",
+      "⟦3⟧": "40",
+      "⟦4⟧": "10"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "5,000",
+      "⟦3⟧": "40",
+      "⟦4⟧": "10"
+    },
+    "source": "⟦0⟧Small batches cost time.⟦1⟧ Each window is a separate read. On the weather data, ⟦2⟧-row batches took ⟦3⟧ seconds, and one batch per year took ⟦4⟧.",
+    "source_hash": "14902a6d7cd703638acc36ebc39025c42f5a4bc53fe6fd777a673b1e0675fdf9"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li6": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "<a href=\"https://github.com/LiJ21/GardenPipe/commit/693cc4b52b3d89e16585af2b3cd6a894f878c87c\">",
+      "⟦3⟧": "<code>693cc4b</code>",
+      "⟦4⟧": "</a>",
+      "⟦5⟧": "1,423",
+      "⟦6⟧": "600",
+      "⟦7⟧": "739"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "<a href=\"https://github.com/LiJ21/GardenPipe/commit/693cc4b52b3d89e16585af2b3cd6a894f878c87c\">",
+      "⟦3⟧": "<code>693cc4b</code>",
+      "⟦4⟧": "</a>",
+      "⟦5⟧": "1,423",
+      "⟦6⟧": "600",
+      "⟦7⟧": "739"
+    },
+    "source": "⟦0⟧Joining streams still rises, slowly.⟦1⟧ These runs stream one source at a time. Joining several streams goes through other code, which needed the same two changes, now in ⟦2⟧commit ⟦3⟧⟦4⟧. With three streams in one shared file, they took 40M rows per date from ⟦5⟧ MiB to about ⟦6⟧ MiB, in less than half the time. The peak still reaches ⟦7⟧ MiB at 80M: each date opens with a pass over its whole file, and that part still grows with rows per date.",
+    "source_hash": "77a9eaac581ea095bf912faab2855218a7e9f727ec9ccffef4a31bfcd667da18"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block054.li7": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>"
+    },
+    "source": "⟦0⟧One machine is still one machine.⟦1⟧ Time grows with the data, so a job with a deadline may need more hardware regardless of memory.",
+    "source_hash": "9372b1b4a82add78cda9170341c2462700f10d7a462aee853b3d784c231cb553"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block055": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "None of this makes a cluster unnecessary. It does change the first question. Before asking how much memory a job needs, ask what each step must remember. For features and linear statistics, the answer is very little, and it is known before the run starts. For everything else, identifying and measuring that state makes the unbudgeted costs visible before a long run. The useful result is a working set you can reason about, and a hard-limit test that checks whether it fits.",
+    "source_hash": "0f75b85aca0d142c95cb5af8845b37c67c34f8a65f0d599b37f66fcef2aaba13"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.block056": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<a href=\"https://github.com/LiJ21/GardenPipe\">",
+      "⟦1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://github.com/LiJ21/GardenPipe/tree/9bc5e3e7c98cd04fa104a4ef629a20137290eff6/examples/weather\">",
+      "⟦3⟧": "</a>",
+      "⟦4⟧": "<a href=\"https://github.com/LiJ21/LiJ21.github.io/tree/main/scripts/gardenpipe_note\">",
+      "⟦5⟧": "</a>",
+      "⟦6⟧": "<code>9bc5e3e</code>",
+      "⟦7⟧": "<a href=\"https://github.com/LiJ21/GardenPipe/commit/89d72445201635a99b3ee373ba4782bababf7cf0\">",
+      "⟦8⟧": "<code>89d7244</code>",
+      "⟦9⟧": "</a>"
+    },
+    "replacements": {
+      "⟦0⟧": "<a href=\"https://github.com/LiJ21/GardenPipe\">",
+      "⟦1⟧": "</a>",
+      "⟦2⟧": "<a href=\"https://github.com/LiJ21/GardenPipe/tree/9bc5e3e7c98cd04fa104a4ef629a20137290eff6/examples/weather\">",
+      "⟦3⟧": "</a>",
+      "⟦4⟧": "<a href=\"https://github.com/LiJ21/LiJ21.github.io/tree/main/scripts/gardenpipe_note\">",
+      "⟦5⟧": "</a>",
+      "⟦6⟧": "<code>9bc5e3e</code>",
+      "⟦7⟧": "<a href=\"https://github.com/LiJ21/GardenPipe/commit/89d72445201635a99b3ee373ba4782bababf7cf0\">",
+      "⟦8⟧": "<code>89d7244</code>",
+      "⟦9⟧": "</a>"
+    },
+    "source": "The ⟦0⟧GardenPipe repository⟦1⟧ contains the framework and the ⟦2⟧weather example⟦3⟧. The ⟦4⟧scripts behind these measurements⟦5⟧ record the configurations. They ran against commit ⟦6⟧ with the two changes described above, which are now in ⟦7⟧commit ⟦8⟧⟦9⟧, together with a small guard for unusual time columns that leaves these results as they are. That folder keeps the changes as patch files, alongside the results for the commit as published.",
+    "source_hash": "adcd2814aa8c86c4be5ded83eda62c8f0038e7ae358d3e55b3e77ea9550d4b21"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.budget_scope": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "The configured budget controls batches and prefetch, not the whole process. Peak memory is roughly a sum of six terms. Reader and allocator buffers turn out to be the largest, so we measure them rather than treating the batch budget as a prediction of total RAM.",
+    "source_hash": "e5aadcd5756775c11a8c3132689185e0ab548ef54e38d7d14f5040141af60e5f"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density001": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "The term we left out",
+    "source_hash": "3aad2362aa32167b751987316837ffc4f87dfcdfb1be2d94076c6852bc18010b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density002": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "80"
+    },
+    "replacements": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "80"
+    },
+    "source": "Every run so far grows the dataset the same way: more dates. That is the easy direction, because a date is the unit GardenPipe reads one at a time. So we also grew it the other way, keeping five dates and raising the rows per date from ⟦0⟧ million to ⟦1⟧ million, with the same five-minute horizon.",
+    "source_hash": "2e3ac30e468e35ee33ca4c73373acce56be50d60463771a56ec235c00ee9c558"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density003": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "554",
+      "⟦1⟧": "1.1",
+      "⟦2⟧": "670",
+      "⟦3⟧": "730"
+    },
+    "replacements": {
+      "⟦0⟧": "554",
+      "⟦1⟧": "1.1",
+      "⟦2⟧": "670",
+      "⟦3⟧": "730"
+    },
+    "source": "On the first version of the code, this test failed. The peak doubled from ⟦0⟧ MiB to ⟦1⟧ GiB, past the limit that every run above had cleared, and the time per row more than tripled. The results above already include the two fixes that came out of it, but that first version had been just as flat along the dates axis, at ⟦2⟧ to ⟦3⟧ MiB. A flat line along one axis had told us nothing about the other.",
+    "source_hash": "6aafe5ccb8826a1ebf509063b2e59cdacfda7d6255aad1477433b90d5d1fc2ab"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density004": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "43",
+      "⟦1⟧": "250",
+      "⟦2⟧": "20",
+      "⟦3⟧": "80",
+      "⟦4⟧": "4",
+      "⟦5⟧": "13,888",
+      "⟦6⟧": "672",
+      "⟦7⟧": "1,064"
+    },
+    "replacements": {
+      "⟦0⟧": "43",
+      "⟦1⟧": "250",
+      "⟦2⟧": "20",
+      "⟦3⟧": "80",
+      "⟦4⟧": "4",
+      "⟦5⟧": "13,888",
+      "⟦6⟧": "672",
+      "⟦7⟧": "1,064"
+    },
+    "source": "The obvious suspects were innocent. Replacing ridge with a loop that discards each batch moved the peak by at most ⟦0⟧ MiB. The allocator, told to return freed memory at once, lowered the peak by about ⟦1⟧ MiB at both sizes we tried, so it set the level but not the slope. Look-ahead seemed certain, because a five-minute horizon holds ⟦2⟧ times as many rows at ⟦3⟧ million rows per date as at ⟦4⟧ million. But when we shortened the horizon to hold the look-ahead at ⟦5⟧ rows, the peak still rose, from ⟦6⟧ MiB to ⟦7⟧ MiB.",
+    "source_hash": "daeab5a598cb87eaa9c37e31172c5ae0793e023cd16208f1377d4a1da33809fb"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density005": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "80",
+      "⟦3⟧": "650",
+      "⟦4⟧": "651",
+      "⟦5⟧": "25",
+      "⟦6⟧": "11"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "80",
+      "⟦3⟧": "650",
+      "⟦4⟧": "651",
+      "⟦5⟧": "25",
+      "⟦6⟧": "11"
+    },
+    "source": "⟦0⟧Time came from a filter.⟦1⟧ Each window is read with an upper bound on time. Parquet files record the range of times in each row group, so a reader can skip everything beyond the window without touching it. But we had written the bound on a computed expression, the time converted to an integer, and a reader cannot compare an expression with its statistics. So every window read on to the end of the date: at the start of an ⟦2⟧-million-row file, ⟦3⟧ of ⟦4⟧ row groups, where a handful would do. Writing the same bound on the column itself took that job from ⟦5⟧ minutes to ⟦6⟧.",
+    "source_hash": "e86b2f0ee247f628c141460ca0255d9e16d0c502d9b1d4ba2bf0dcf50e37345e"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density006": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "20",
+      "⟦3⟧": "200"
+    },
+    "replacements": {
+      "⟦0⟧": "<strong>",
+      "⟦1⟧": "</strong>",
+      "⟦2⟧": "20",
+      "⟦3⟧": "200"
+    },
+    "source": "⟦0⟧Memory came from a query.⟦1⟧ To cut a date into windows, GardenPipe needs the next chunk of timestamps, and it took them from one query held open across the whole date. That looks harmless, since it consumes only a few chunks at a time. But an open query is not a cursor. A streaming engine works ahead of a slow consumer. At ⟦2⟧ threads, this one held up to about ⟦3⟧ MiB of what look like decoded timestamps, plus compressed read-ahead that grew with the file. Training holds two dates open, so that cost counted twice. It appeared on no line of our budget, and lowering the engine's read-ahead setting removed only part of it.",
+    "source_hash": "8bd9157b0b591e6317dc32de399e0e35eb904b2de0fe8b47200dcfdea864f6a4"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density007": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "3",
+      "⟦1⟧": "5",
+      "⟦2⟧": "40",
+      "⟦3⟧": "100"
+    },
+    "replacements": {
+      "⟦0⟧": "3",
+      "⟦1⟧": "5",
+      "⟦2⟧": "40",
+      "⟦3⟧": "100"
+    },
+    "source": "The fix came from the question of this note. What does cutting a date into windows actually need to remember between windows? One integer: the row it has reached. So each chunk of timestamps is now its own short query, which starts at that row and reads a row group or two. The open query had been storing hundreds of megabytes in place of one number. The short queries are not free: they add ⟦0⟧ to ⟦1⟧ seconds to a ⟦2⟧-million-row job, and fetching more timestamps per query wins that back by spending about ⟦3⟧ MiB of the peak. We kept the memory.",
+    "source_hash": "1c97395d2a0400926979e1db03ced548cbc820855c0c771cc3529e404ca5351b"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density008.figcaption1": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "13,888"
+    },
+    "replacements": {
+      "⟦0⟧": "13,888"
+    },
+    "source": "Five dates at each density. The dashed line shortens the horizon so that the look-ahead stays at ⟦0⟧ rows.",
+    "source_hash": "ffb98e8f72988d5e9c5a9370c4e7768fc60996b378db5582c998d7f9eb7626f8"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density009": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "13,888",
+      "⟦10⟧": "603",
+      "⟦11⟧": "692",
+      "⟦12⟧": "5",
+      "⟦13⟧": "10",
+      "⟦14⟧": "<sup>",
+      "⟦15⟧": "16",
+      "⟦16⟧": "</sup>",
+      "⟦1⟧": "584",
+      "⟦2⟧": "617",
+      "⟦3⟧": "4",
+      "⟦4⟧": "80",
+      "⟦5⟧": "1.23",
+      "⟦6⟧": "1.29",
+      "⟦7⟧": "722",
+      "⟦8⟧": "540",
+      "⟦9⟧": "8"
+    },
+    "replacements": {
+      "⟦0⟧": "13,888",
+      "⟦10⟧": "603",
+      "⟦11⟧": "692",
+      "⟦12⟧": "5",
+      "⟦13⟧": "10",
+      "⟦14⟧": "<sup>",
+      "⟦15⟧": "16",
+      "⟦16⟧": "</sup>",
+      "⟦1⟧": "584",
+      "⟦2⟧": "617",
+      "⟦3⟧": "4",
+      "⟦4⟧": "80",
+      "⟦5⟧": "1.23",
+      "⟦6⟧": "1.29",
+      "⟦7⟧": "722",
+      "⟦8⟧": "540",
+      "⟦9⟧": "8"
+    },
+    "source": "With both changes and the look-ahead held at ⟦0⟧ rows, the peak stays between ⟦1⟧ and ⟦2⟧ MiB from ⟦3⟧ million to ⟦4⟧ million rows per date, and time stays between ⟦5⟧ and ⟦6⟧ seconds per million rows. With the five-minute horizon it rises to ⟦7⟧ MiB, about ⟦8⟧ bytes for each row of look-ahead. That remaining rise is the third line of the budget: a term we declared, at a size we can predict. A single peak is only good to a few tens of MiB, though: repeats of one job at ⟦9⟧ million rows per date ranged from ⟦10⟧ to ⟦11⟧ MiB. Neither change moved the answer. No fitted coefficient changed by more than ⟦12⟧ × ⟦13⟧⟦14⟧−⟦15⟧⟦16⟧, and the weather forecasts below are identical to the last bit.",
+    "source_hash": "68a36ac9ffb9008204b4e6e8d0e2dc517f6190bd41194f47d573c95f0a8a1479"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density010": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "80",
+      "⟦2⟧": "400",
+      "⟦3⟧": "220",
+      "⟦4⟧": "11",
+      "⟦5⟧": "690"
+    },
+    "replacements": {
+      "⟦0⟧": "1",
+      "⟦1⟧": "80",
+      "⟦2⟧": "400",
+      "⟦3⟧": "220",
+      "⟦4⟧": "11",
+      "⟦5⟧": "690"
+    },
+    "source": "Under the ⟦0⟧ GiB limit, this is the difference between a result and a failure. With ⟦1⟧ million rows per date across five dates—⟦2⟧ million rows in total—the first version was killed after ⟦3⟧ seconds. The fixed one finished in ⟦4⟧ minutes, peaking at ⟦5⟧ MiB.",
+    "source_hash": "d09a6650e0270dbbf7d3824c7661ebb00cd3c845c99bc0e660c47b0b0aafe1cb"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.density011": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "This is the failure from the opening of this note, in our own code. Peak memory was a side effect of a reasonable decision, and nobody had written the number down. A term that is not written down is not bounded, however flat the line you happened to draw.",
+    "source_hash": "49cd8a84362e629f4db21cc66b0dfc1980383c7484e31e58104f5e5b169a67df"
+  },
+  "note.gardenpipe-bounded-memory.gardenpipe.reader_buffers": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {
+      "⟦0⟧": "20",
+      "⟦1⟧": "585",
+      "⟦2⟧": "375",
+      "⟦3⟧": "16",
+      "⟦4⟧": "24",
+      "⟦5⟧": "273",
+      "⟦6⟧": "<code>POLARS_MAX_THREADS</code>"
+    },
+    "replacements": {
+      "⟦0⟧": "20",
+      "⟦1⟧": "585",
+      "⟦2⟧": "375",
+      "⟦3⟧": "16",
+      "⟦4⟧": "24",
+      "⟦5⟧": "273",
+      "⟦6⟧": "<code>POLARS_MAX_THREADS</code>"
+    },
+    "source": "The largest constant is one we did not plan for. Polars sizes its buffers from the thread count, and the allocator decides how quickly freed memory goes back. At the default of ⟦0⟧ threads, a five-date run peaks at ⟦1⟧ MiB. At two threads it peaks at ⟦2⟧ MiB and finishes in ⟦3⟧ seconds instead of ⟦4⟧. With four threads and the allocator told to return memory at once, it peaks at ⟦5⟧ MiB. We did not trace why fewer threads run faster here, and this is one job on one machine, but ⟦6⟧ is worth trying before buying memory.",
+    "source_hash": "9f1604c89a3cdc39651bb916aa044c038895296a4eddabd4cd03fabdf2bd6bef"
+  },
+  "note.gardenpipe-bounded-memory.subtitle": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "What does a training run actually need to remember?",
+    "source_hash": "9d9fa3567f09218a6553e4dfa39f19705c156ef46e03c4dce1fcedbef8f55785"
   },
   "note.qleaf-inference-latency.qleaf.block001": {
     "context": "blog/qleaf-inference-latency/index.html",
@@ -3735,6 +6937,13 @@
     "source": "About",
     "source_hash": "ef1e4540effceec8a3b95563a9a074cd47af62b206fc4b75ed9a553a0dcac364"
   },
+  "shared.515f38ac864e3da7": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "We introduce GardenPipe, a training framework for a single workstation that treats memory as a budget you set. Its design rests on one question: how little of the past can each step keep?",
+    "source_hash": "a11b711d874b12bffba2938f18588bdd4c0ef5990ebd78e0eea29bdbd354fe00"
+  },
   "shared.539e7b7b67ab7874": {
     "context": "blog.html",
     "protected": {},
@@ -3819,6 +7028,19 @@
     "source": "PDF · ⟦0⟧ ↓",
     "source_hash": "0aeeb94d2e46ebad2a6dbb70906cdc6cb984ed59d7ce8406d8fdf121e33114c5"
   },
+  "shared.791bc909fc0e0d61": {
+    "context": "blog.html",
+    "protected": {
+      "⟦0⟧": "<a href=\"blog/gardenpipe-bounded-memory/index.html\">",
+      "⟦1⟧": "</a>"
+    },
+    "replacements": {
+      "⟦0⟧": "<a href=\"blog/gardenpipe-bounded-memory/index.html\">",
+      "⟦1⟧": "</a>"
+    },
+    "source": "⟦0⟧Arbitrarily large data, bounded memory⟦1⟧",
+    "source_hash": "33f3deb35d892172095694300540b92dc1041b278c349600e3f3f3bc434120e0"
+  },
   "shared.8204cdf27bb8adfd": {
     "context": "404.html",
     "protected": {},
@@ -3845,6 +7067,13 @@
     "replacements": {},
     "source": "Publications",
     "source_hash": "beaec167d9b718a07b3e579003b0797e9d871641e7aeb6b66455281f413affbc"
+  },
+  "shared.859acc091ecd17ed": {
+    "context": "blog/gardenpipe-bounded-memory/index.html",
+    "protected": {},
+    "replacements": {},
+    "source": "Arbitrarily large data, bounded memory",
+    "source_hash": "940e923b8b2f3b8ae54add1b72ea6b3535ef2f74984225f6c619527e500739c1"
   },
   "shared.8701f954069a428e": {
     "context": "publications.html",

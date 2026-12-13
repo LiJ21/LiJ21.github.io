@@ -10,6 +10,9 @@
     <loc>https://jjli.info/blog.html</loc>
   </url>
   <url>
+    <loc>https://jjli.info/blog/gardenpipe-bounded-memory/</loc>
+  </url>
+  <url>
     <loc>https://jjli.info/blog/qleaf-inference-latency/</loc>
   </url>
   <url>
@@ -29,6 +32,9 @@
   </url>
   <url>
     <loc>https://jjli.info/zh/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://jjli.info/zh/blog/gardenpipe-bounded-memory/</loc>
   </url>
   <url>
     <loc>https://jjli.info/zh/blog/qleaf-inference-latency/</loc>

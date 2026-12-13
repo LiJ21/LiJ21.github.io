@@ -3,9 +3,9 @@ title: "Arbitrarily large data, bounded memory"
 subtitle: "What does a training run actually need to remember?"
 slug: gardenpipe-bounded-memory
 date: 2026-11-05
-summary: "We introduce GardenPipe, a training framework for a single workstation that treats memory as a budget you set. Its guarantee rests on one question: how little of the past can each step keep?"
+summary: "We introduce GardenPipe, a training framework for a single workstation that treats memory as a budget you set. Its design rests on one question: how little of the past can each step keep?"
 tags: [Machine learning, Systems]
-draft: true
+draft: false
 ---
 
 <!-- i18n: gardenpipe.block001 -->
@@ -22,7 +22,7 @@ GardenPipe starts from a different premise: memory is an input you set, not an o
 
 <!-- i18n: gardenpipe.block004 -->
 
-In this note, we describe the memory model rather than the code. We begin with the budget and the question underneath it: what does a training run actually need to remember? We then measure whether the bound holds, up to a billion rows on a machine with 31 GiB of RAM. That measurement found a term we had left out of the budget, and the fix came from the same question. Finally, we use real weather data to check that streaming does not change the answer, and to assess how good the fit is. That assessment is less flattering than the first table suggests, and it leads back to memory.
+In this note, we describe the memory model rather than the code. We begin with the budget and the question underneath it: what does a training run actually need to remember? We then test whether memory stays bounded as the data grow, up to a billion rows on a machine with 31 GiB of RAM. That measurement found a term we had left out of the budget, and the fix came from the same question. Finally, we use real weather data to check that streaming does not change the answer, and to assess how good the fit is. That assessment is less flattering than the first table suggests, and it leads back to memory.
 
 <!-- i18n: gardenpipe.block005 -->
 
@@ -34,15 +34,19 @@ In this note, we describe the memory model rather than the code. We begin with t
 
 <!-- i18n: gardenpipe.block007 -->
 
-The guarantee is easy to state: growing the dataset adds time, not memory, whether it grows by more dates or by more rows in each date. GardenPipe reads one date at a time, cuts each date into windows of about `batch_size` rows, and hands the model fixed-size batches. Peak memory is then roughly a sum of six terms. The table gives the shape of that sum, not its size: reader and allocator buffers turn out to be the largest term, and we measure them below.
+The aim is to make more rows cost time rather than more resident data. GardenPipe reads one date at a time and cuts each date into windows of about `batch_size` rows, with any required look-ahead. For the single-source ridge pipeline tested here, this keeps memory roughly flat as the data grow, provided the feature count, look-ahead in rows, and reader settings stay fixed.
+
+<!-- i18n: gardenpipe.budget_scope -->
+
+The configured budget controls batches and prefetch, not the whole process. Peak memory is roughly a sum of six terms. Reader and allocator buffers turn out to be the largest, so we measure them rather than treating the batch budget as a prediction of total RAM.
 
 <!-- i18n: gardenpipe.block008 -->
 
 | Term | Set by | Grows with the data? |
 | --- | --- | --- |
 | Interpreter and libraries | Your environment | No |
-| Reader and allocator buffers | Thread count | No |
-| One window and its look-ahead | Batch size, target horizon | Only if the horizon spans more rows |
+| Reader and allocator buffers | Thread count, file layout, reader behavior | Must be checked; streaming alone is not enough |
+| One window and its look-ahead | Batch size, target horizon, timestamp density | Yes, if the horizon or one timestamp contains more rows |
 | One batch: rows × columns × 8 bytes | Batch size, feature count | No |
 | Prefetch | A budget in bytes | No |
 | Model state | The model | Depends on the model |
@@ -50,8 +54,8 @@ The guarantee is easy to state: growing the dataset adds time, not memory, wheth
 <!-- i18n: gardenpipe.block009 -->
 
 <figure class="note-figure">
-  <div class="diagram-scroll" tabindex="0" role="region" aria-label="What grows with the data"><img src="/assets/posts/gardenpipe-bounded-memory/budget.svg" width="720" height="332" alt="Files on disk, one per date, grow with the data. In memory, one window, one batch, a prefetch budget, the interpreter and reader buffers, and model state are fixed by settings chosen before the run." loading="lazy"></div>
-  <figcaption>Only the files on the left grow with the data. Everything on the right is set before the run begins, apart from model state, which depends on the model.</figcaption>
+  <div class="diagram-scroll" tabindex="0" role="region" aria-label="What grows with the data"><img src="/assets/posts/gardenpipe-bounded-memory/budget.svg" width="720" height="332" alt="Files on disk grow with the data. The working set contains windows, batches, prefetch, runtime buffers, and model state. The batch budget does not cap all of these terms." loading="lazy"></div>
+  <figcaption>The working set can stay fixed while the files grow, provided window state and model state stay fixed too. Reader buffers sit outside the configured batch budget and must be checked separately.</figcaption>
 </figure>
 
 <!-- i18n: gardenpipe.block010 -->
@@ -60,7 +64,7 @@ Two design choices make this more than arithmetic. First, prefetch is budgeted i
 
 <!-- i18n: gardenpipe.block011 -->
 
-Second, a budget that cannot work fails at the start. If prefetch cannot hold what a pass needs, GardenPipe rejects it before any worker starts. In our test, a 1 MiB budget stopped after 0.3 seconds, with an error stating what it needed: 12 million bytes, or a batch of at most 8,738 rows. That is the same mistake as the failure at minute 22, at a much lower price.
+Second, an insufficient batch budget fails at the start. If prefetch cannot hold the batches a pass needs, GardenPipe rejects it before any worker starts. In our test, a 1 MiB budget stopped after 0.3 seconds, with an error stating what it needed: 12 million bytes, or a batch of at most 8,738 rows. That catches one cause of the failure at minute 22, at a much lower price. It does not preflight the memory used by every reader, feature, or model.
 
 <!-- i18n: gardenpipe.block012 -->
 
@@ -72,7 +76,7 @@ Streaming is easy. Streaming without changing the answer is the hard part. Cut a
 
 <!-- i18n: gardenpipe.block014 -->
 
-The useful question is therefore not how large the data are, but how much of the past each step must keep. A physicist would recognize the idea: a state is the smallest description of the past that makes the future independent of it. GardenPipe looks for such a state for everything that crosses a batch boundary.
+The useful question is therefore not how large the data are, but how much of the past each step must keep. For each operation, we want enough state to continue at the next batch without reading the past again. GardenPipe makes that state explicit for everything that crosses a batch boundary.
 
 <!-- i18n: gardenpipe.block015 -->
 
@@ -80,15 +84,15 @@ The useful question is therefore not how large the data are, but how much of the
 | --- | --- | --- |
 | Where the next window starts | One row number | No |
 | Exponential average | One value and one timestamp | No |
-| Lag or rolling window | That much history | No |
+| Lag or rolling window | That much history | Fixed in rows; a time window can grow with density |
 | Forward target | One horizon of look-ahead | Only if the horizon spans more rows |
-| Ridge regression | *X′X*, *X′y*, and the means | No |
+| Ridge regression | *X′X*, *X′y*, counts, and centering/scaling statistics | No |
 | Neural network | Weights and optimizer state | No |
 | Boosted trees, in core | A quantized copy of the rows | Yes |
 
 <!-- i18n: gardenpipe.block016 -->
 
-The ridge row deserves attention. For a linear model, *X′X* and *X′y* are sufficient statistics: they hold everything the data can tell the model. A billion rows with 20 features compress, without loss, to a 20 × 20 matrix. The result is not an approximation to the full-data solution. It is that solution.
+The ridge row deserves attention. For a fixed feature map and squared-error objective, the fit needs *X′X* and *X′y*, together with the count and statistics for centering and scaling. A billion rows with 20 features reduce to a 20 × 20 matrix, a 20-element target vector, and a few additional sums. These statistics are enough to recover the full-data ridge solution in exact arithmetic; streaming changes the order of floating-point operations, so we check the numerical agreement below. They do not preserve everything in the dataset, or suffice for every model.
 
 <!-- i18n: gardenpipe.block017 -->
 
@@ -100,7 +104,7 @@ The price is discipline. Files must be sorted by time. Plain feature expressions
 
 <!-- i18n: gardenpipe.block019 -->
 
-We measured this on generated data: one mean-reverting series at four million rows per day, an exponential average, a five-minute forward target, and ridge regression over walk-forward folds. Each run was a fresh process on a 12-core, 20-thread machine with 31 GiB of RAM, and each began with its files out of the page cache, because data larger than RAM cannot all sit there. The control is the same pipeline with one flag changed, so that each source is materialized in memory instead of streamed. These runs include two fixes that the measurements themselves forced, which we describe [below](#density).
+We measured this on generated data: one mean-reverting series at four million rows per day, an exponential average, a five-minute forward target, and ridge regression over walk-forward folds. Each run was a fresh process on a 12-core, 20-thread machine with 31 GiB of RAM, and each began with its files out of the page cache, because data larger than RAM cannot all sit there. The control uses the same features, folds, and model, but materializes each source in memory instead of streaming it; it also omits the streaming prefetch wrapper. These runs include two fixes that the measurements themselves forced, which we describe [below](#density).
 
 <!-- i18n: gardenpipe.block020 -->
 
@@ -121,12 +125,12 @@ While the data grow eighteenfold, the streamed peak moves from 590 to 619 MiB. F
 
 <figure class="note-figure">
   <div class="diagram-scroll" tabindex="0" role="region" aria-label="Peak memory against dataset size"><img src="/assets/posts/gardenpipe-bounded-memory/scale.svg" width="720" height="356" alt="Peak memory of the materialized run rises in a straight line with the number of rows. Peak memory of the streamed run stays flat." loading="lazy"></div>
-  <figcaption>Same pipeline, same data, same test score. One flag changes how the data reach the model.</figcaption>
+  <figcaption>Same features, folds, and model, with test scores agreeing to floating-point precision. The difference is how the data reach the model.</figcaption>
 </figure>
 
 <!-- i18n: gardenpipe.block023 -->
 
-A peak is an observation, not a bound, so we also enforced one. We ran both modes on 30 days of data, 120 million rows, under a 1 GiB cgroup limit with swap disabled. The streamed run finished in 148 seconds, peaking at 586 MiB. The materialized run looked healthier for most of its life: for 21 seconds it never passed 550 MiB, while the streamed run touched 563 MiB over the same stretch. Then it went from 550 MiB to the limit in under half a second, and the kernel killed it a second later. Nothing in those 21 seconds would have warned anyone.
+A measured peak does not guarantee that the next run will fit, so we also tested against a hard limit. We ran both modes on 30 days of data, 120 million rows, under a 1 GiB cgroup limit with swap disabled. The streamed run finished in 148 seconds, peaking at 586 MiB. The materialized run looked healthier for most of its life: for 21 seconds it never passed 550 MiB, while the streamed run touched 563 MiB over the same stretch. Then it went from 550 MiB to the limit in under half a second, and the kernel killed it a second later. The early RSS trace alone gave no warning of that allocation.
 
 <!-- i18n: gardenpipe.block024 -->
 
@@ -141,7 +145,7 @@ The same limit held for a billion rows, at ten million rows per date over 100 da
 
 <!-- i18n: gardenpipe.block026 -->
 
-Within the bound, the peak still depends on what you choose. Batch size moves it most, and it trades memory against time. Each row below is the same 40-million-row job, with the prefetch budget raised to fit the largest batches, and test R² agrees across all of them to within 10<sup>−15</sup>.
+Even when memory stays flat with dataset size, the peak still depends on what you choose. Batch size moves it most, and it trades memory against time. Each row below is the same 40-million-row job, with the prefetch budget raised to fit the largest batches, and test R² agrees across all of them to within 10<sup>−15</sup>.
 
 <!-- i18n: gardenpipe.block027 -->
 
@@ -158,6 +162,8 @@ Within the bound, the peak still depends on what you choose. Batch size moves it
 <!-- i18n: gardenpipe.block028 -->
 
 Workers add memory too: 557 MiB with one, 615 with two, 718 with four, and 825 with eight. The prefetch budget barely matters in these runs, with peaks of 557 to 620 MiB from a 16 MiB budget to a 1 GiB one, because ridge empties the queue as fast as the workers fill it. With a slow consumer it binds, as it should: holding each batch for 300 ms, the peak goes from 554 MiB at a 16 MiB budget to 1.9 GiB at a 1 GiB budget.
+
+<!-- i18n: gardenpipe.reader_buffers -->
 
 The largest constant is one we did not plan for. Polars sizes its buffers from the thread count, and the allocator decides how quickly freed memory goes back. At the default of 20 threads, a five-date run peaks at 585 MiB. At two threads it peaks at 375 MiB and finishes in 16 seconds instead of 24. With four threads and the allocator told to return memory at once, it peaks at 273 MiB. We did not trace why fewer threads run faster here, and this is one job on one machine, but `POLARS_MAX_THREADS` is worth trying before buying memory.
 
@@ -202,7 +208,7 @@ With both changes and the look-ahead held at 13,888 rows, the peak stays between
 
 <!-- i18n: gardenpipe.density010 -->
 
-Under the 1 GiB limit, this is the difference between a result and a failure. On the 80-million-row job, the first version was killed after 220 seconds, and the fixed one finished in 11 minutes, peaking at 690 MiB.
+Under the 1 GiB limit, this is the difference between a result and a failure. With 80 million rows per date across five dates—400 million rows in total—the first version was killed after 220 seconds. The fixed one finished in 11 minutes, peaking at 690 MiB.
 
 <!-- i18n: gardenpipe.density011 -->
 
@@ -214,11 +220,11 @@ This is the failure from the opening of this note, in our own code. Peak memory 
 
 <!-- i18n: gardenpipe.block030 -->
 
-Generated data can demonstrate a bound, but not that a method is correct on real observations. For that, we use the Jena weather archive: eight years of fourteen measurements every ten minutes from one station, 420,223 rows in all. Memory is not the point here, because the data fit comfortably in RAM. That is exactly what makes them useful: we can compare streaming with a full pass.
+Generated data let us test memory scaling under controlled conditions. They do not establish that the same pipeline handles real observations correctly. For that, we use the Jena weather archive: eight years of fourteen measurements every ten minutes from one station, 420,223 rows in all. Memory is not the point here, because the data fit comfortably in RAM. That is exactly what makes them useful: we can compare streaming with a full pass.
 
 <!-- i18n: gardenpipe.block031 -->
 
-The task is to forecast the temperature change over the next six hours, from every full hour. The 18 features include wind components, calendar terms, differences against earlier observations, and exponential averages of temperature and pressure. A label requires an observation at exactly six hours ahead; across a gap it is missing rather than borrowed from a nearby reading. Folds follow the calendar. Regularization is chosen on 2013 and 2014, the model is refitted on 2009–2014, and 2015–2016 are tested once.
+The task is to forecast the temperature change over the next six hours, from every full hour. The 18 features include wind components, calendar terms, differences against earlier observations, and exponential averages of temperature and pressure. A label requires an observation at exactly six hours ahead; across a gap it is missing rather than borrowed from a nearby reading. Folds follow the calendar. Regularization is chosen on 2013 and 2014, the model is refitted on 2009–2014, and 2015–2016 form the held-out test period. The diagnostics below reuse that period to investigate errors; model settings are selected on the validation folds.
 
 <!-- i18n: gardenpipe.block032 -->
 
@@ -230,7 +236,7 @@ We start with the test that matters most for this note. We fitted ridge with bat
 | --- | ---: | ---: | ---: |
 | Persistence | 3.26 | 4.29 | – |
 | Daily persistence | 2.62 | 3.42 | 19.6% |
-| Ridge, calendar features | 1.97 | 2.56 | 39.6% |
+| Ridge, current observations and calendar features | 1.97 | 2.56 | 39.6% |
 | Ridge, all 18 features | 1.70 | 2.21 | 47.7% |
 
 <!-- i18n: gardenpipe.block034 -->
@@ -258,15 +264,15 @@ By the standard checks, the model behaves well. RMSE is 2.20 °C on the training
 
 <!-- i18n: gardenpipe.block039 -->
 
-Errors also behave as a good forecast's should. Neighboring six-hour forecasts share most of their window, so errors correlate at 0.86 after one hour and 0.49 after three. At six hours, once the windows no longer overlap, the correlation falls to **0.01**. Past errors no longer say anything about future ones.
+The residual autocorrelation is reassuring at first. Neighboring six-hour forecasts share most of their window, so errors correlate at 0.86 after one hour and 0.49 after three. At six hours, once the windows no longer overlap, the correlation falls to **0.01**. That gives little evidence of a linear relationship at this lag. It does not rule out nonlinear dependence or errors predictable from other inputs.
 
 <!-- i18n: gardenpipe.block040 -->
 
-The largest errors come from weather that one station cannot see coming. The worst forecast in the two test years was issued at 07:00 on 1 June 2015. The model expected 22.2 °C at 13:00, and the station recorded 10.3 °C. Humidity was 68% when the forecast was issued and 81% an hour later, and the temperature fell through a morning that normally warms. The worst 1% of hours hold 12% of the squared error.
+The largest miss coincides with a sharp weather change. The observations show what the model missed, but not whether one station could have predicted it. The worst forecast in the two test years was issued at 07:00 on 1 June 2015. The model expected 22.2 °C at 13:00, and the station recorded 10.3 °C. Humidity was 68% when the forecast was issued and 81% an hour later, and the temperature fell through a morning that normally warms. The worst 1% of hours hold 12% of the squared error.
 
 <!-- i18n: gardenpipe.block041 -->
 
-So far, this reads like a good model. It is not quite one. In the 5% of hours where it forecasts the strongest warming, the model expects 7.3 °C and the station records 8.7 °C. Mean error by month and issue hour shows more: forecasts issued on August mornings run up to 2.1 °C too cold, and those issued on December afternoons up to 1.4 °C too warm. With 288 cells this could be noise, but it is not. The pattern correlates at **0.81** between 2015 and 2016.
+So far, this reads like a good model. It is not quite one. In the 5% of hours where it forecasts the strongest warming, the model expects 7.3 °C and the station records 8.7 °C. Mean error by month and issue hour shows more: forecasts issued on August mornings run up to 2.1 °C too cold, and those issued on December afternoons up to 1.4 °C too warm. With 288 cells, some large means are expected by chance. But the maps correlate at **0.81** between 2015 and 2016, evidence of a recurring pattern rather than just isolated noisy cells.
 
 <!-- i18n: gardenpipe.block043 -->
 
@@ -281,7 +287,7 @@ The direct test is to fit a more flexible model on the same inputs, folds, and t
 
 <!-- i18n: gardenpipe.block044 -->
 
-This is the main lesson of the exercise. Every check above passed, and the model still left more than a fifth of its error on the table. A small train–test gap and a slope of one show that a model is not overfitting. Uncorrelated errors show that past errors cannot predict future ones. None of them shows that the inputs have been used well. Ridge is an honest model here, but an underfitted one.
+This is the main lesson of the exercise. The aggregate checks looked reassuring, yet a more flexible model reduced MAE by more than a fifth on the same inputs. The train–test gap, calibration slope, and residual autocorrelation each check a different aspect of the fit. They do not tell us whether the model has captured the useful structure in the inputs. The repeatable conditional bias and the improvement from boosting make the stronger case: ridge is underfitting this task.
 
 <!-- i18n: gardenpipe.block045 -->
 
@@ -289,11 +295,11 @@ This is the main lesson of the exercise. Every check above passed, and the model
 
 <!-- i18n: gardenpipe.block046 -->
 
-There is an uncomfortable detail in that result. The most accurate model so far is also the one with the weakest memory guarantee. In-core gradient boosting holds a quantized copy of the rows, about 46 bytes per row on the generated data. XGBoost's external-memory mode saved 17–21% of the peak at 1.4 to 1.5 times the time, and it still grew by 39 bytes per row. Under a 2 GiB limit on 40 million rows, the in-core run was killed and the external one finished at 1.8 GiB. Under 1 GiB, both were killed.
+There is an uncomfortable detail in that result. The most accurate model so far still uses memory that grows with the rows. In-core gradient boosting holds a quantized copy of the rows, about 46 bytes per row on the generated data. XGBoost's external-memory mode saved 17–21% of the peak at 1.4 to 1.5 times the time, and it still grew by 39 bytes per row. Under a 2 GiB limit on 40 million rows, the in-core run was killed and the external one finished at 1.8 GiB. Under 1 GiB, both were killed.
 
 <!-- i18n: gardenpipe.block047 -->
 
-Ridge offers another route, because its state grows with the number of features, not the number of rows. That suggests spending memory on width instead of length. We project the 18 standardized inputs onto random directions and take cosines. These are [random Fourier features](https://papers.nips.cc/paper/3182-random-features-for-large-scale-kernel-machines), and a linear model on them approximates a kernel machine. However many rows pass through, *X′X* stays the same size.
+Ridge offers another route, because its state grows with the number of features, not the number of rows. That suggests spending memory on width instead of length. We project the 18 standardized inputs onto random directions, add random phases, and take cosines, then append those features to the original inputs. These are [random Fourier features](https://papers.nips.cc/paper/3182-random-features-for-large-scale-kernel-machines), and they approximate a Gaussian kernel; here the original inputs also retain a linear component. However many rows pass through, *X′X* stays the same size.
 
 <!-- i18n: gardenpipe.block048 -->
 
@@ -318,7 +324,7 @@ With 2,000 features, streamed through the same pipeline, ridge comes within abou
 
 <!-- i18n: gardenpipe.block051 -->
 
-We do not claim that random features generally keep up with boosting. This is one small dataset, and we compared only two kernel widths, on the validation folds. The cost also moves, as it should: with 2,000 features, fitting took three times as long, the peak rose by about 210 MiB, and each row updates a matrix of about four million entries. All of that grows with the width, which we chose before the run. None of it grows with the rows. Averaging the two models gives an MAE of 1.32 °C, so neither has exhausted these inputs.
+We do not claim that random features generally keep up with boosting. This is one small dataset, and we compared only two kernel widths, on the validation folds. The cost also moves, as it should: with 2,000 features, fitting took three times as long, the peak rose by about 210 MiB, and each row updates a matrix of about four million entries. The working state grows with the width, which we chose before the run; total computation still grows with the rows. As an exploratory check on the same test period, averaging the two models gives an MAE of 1.32 °C, suggesting that their errors are partly complementary.
 
 <!-- i18n: gardenpipe.block052 -->
 
@@ -326,14 +332,14 @@ We do not claim that random features generally keep up with boosting. This is on
 
 <!-- i18n: gardenpipe.block053 -->
 
-"Arbitrarily large" has a precise meaning here. The bound concerns the number of dates and the rows in each date, with a few exceptions worth stating.
+"Arbitrarily large" means that the total row count need not determine the resident working set. It is a property of a chosen execution path and fixed-size state, not a promise that every GardenPipe configuration fits a specified total-RAM limit. The measurements above support it for the single-source ridge path under the stated settings. The conditions matter:
 
 <!-- i18n: gardenpipe.block054 -->
 
 - **Look-ahead is counted in rows.** A horizon in minutes holds more rows as the data get denser, at about 540 bytes per row here. With one source, it is the one term that still grows with rows per date.
 - **One timestamp is indivisible.** A window never splits a timestamp, so a burst of rows at one time makes a larger batch.
 - **A date without windows is a unit of its own.** With no target or front pad, the streaming scan can hold most of a date, so very large dates should be split into smaller files.
-- **The budget counts batches.** Reader and allocator buffers sit outside it. With a slow consumer, each MiB of budget added about 1.4 MiB to the peak, so leave a margin.
+- **The budget counts batches.** Reader and allocator buffers sit outside it, and file layout matters: larger Parquet row groups raised the peak by up to 45% in the multi-source tests. With a slow consumer, each MiB of budget added about 1.4 MiB to the peak, so leave a margin.
 - **Convenience spends the budget.** Keeping every prediction, caching arrays across trials, or using a non-streaming adapter all trade the bound for speed or ease.
 - **Small batches cost time.** Each window is a separate read. On the weather data, 5,000-row batches took 40 seconds, and one batch per year took 10.
 - **Joining streams still rises, slowly.** These runs stream one source at a time. Joining several streams goes through other code, which needed the same two changes, now in [commit `693cc4b`](https://github.com/LiJ21/GardenPipe/commit/693cc4b52b3d89e16585af2b3cd6a894f878c87c). With three streams in one shared file, they took 40M rows per date from 1,423 MiB to about 600 MiB, in less than half the time. The peak still reaches 739 MiB at 80M: each date opens with a pass over its whole file, and that part still grows with rows per date.
@@ -341,7 +347,7 @@ We do not claim that random features generally keep up with boosting. This is on
 
 <!-- i18n: gardenpipe.block055 -->
 
-None of this makes a cluster unnecessary. It does change the first question. Before asking how much memory a job needs, ask what each step must remember. For features and linear statistics, the answer is very little, and it is known before the run starts. For everything else, the answer is at least a number you chose rather than one you discover at minute 22.
+None of this makes a cluster unnecessary. It does change the first question. Before asking how much memory a job needs, ask what each step must remember. For features and linear statistics, the answer is very little, and it is known before the run starts. For everything else, identifying and measuring that state makes the unbudgeted costs visible before a long run. The useful result is a working set you can reason about, and a hard-limit test that checks whether it fits.
 
 <!-- i18n: gardenpipe.block056 -->
 

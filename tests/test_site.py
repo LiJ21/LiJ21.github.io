@@ -54,7 +54,7 @@ class HomepageTests(unittest.TestCase):
     def test_latest_note_links_to_the_newest_post(self):
         for prefix in ("", "zh/"):
             card = page(prefix + "index.html").select_one(".home-note .note-preview h3 a")
-            self.assertEqual(card["href"], "blog/qleaf-inference-latency/index.html")
+            self.assertEqual(card["href"], "blog/gardenpipe-bounded-memory/index.html")
             self.assertTrue((ROOT / prefix / card["href"]).exists())
 
     def test_latest_note_precedes_experience(self):

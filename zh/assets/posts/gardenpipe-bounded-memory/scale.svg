@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="720" height="356" viewBox="0 0 720 356" role="img" aria-labelledby="title">
+<ns0:title id="title">Peak memory against dataset size, streaming and materialized</ns0:title>
+<ns0:defs><ns0:marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><ns0:path d="M0 0 L8 4 L0 8Z" fill="#111111" /></ns0:marker></ns0:defs>
+<ns0:rect width="720" height="356" fill="white" />
+<ns0:g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#111111">
+<ns0:text x="24.0" y="32.0" font-size="13" font-weight="600" text-anchor="start" fill="#111111">PEAK MEMORY AS THE DATA GROW</ns0:text>
+<ns0:path d="M24.0 54.5 L40.0 54.5" fill="none" stroke="#d95926" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<ns0:text x="46.0" y="59.0" font-size="13" font-weight="400" text-anchor="start" fill="#505050">Materialized in memory</ns0:text>
+<ns0:path d="M220.8 54.5 L236.8 54.5" fill="none" stroke="#0550ae" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<ns0:text x="242.8" y="59.0" font-size="13" font-weight="400" text-anchor="start" fill="#505050">Streamed</ns0:text>
+<ns0:text x="72.0" y="88.0" font-size="13" font-weight="400" text-anchor="start" fill="#505050">Peak RSS, GiB</ns0:text>
+<ns0:path d="M72.0 290.0 L662.0 290.0" fill="none" stroke="#e6e6e6" stroke-width="1" />
+<ns0:text x="62.0" y="294.0" font-size="12" font-weight="400" text-anchor="end" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">0</ns0:text>
+<ns0:path d="M72.0 242.5 L662.0 242.5" fill="none" stroke="#e6e6e6" stroke-width="1" />
+<ns0:text x="62.0" y="246.5" font-size="12" font-weight="400" text-anchor="end" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">5</ns0:text>
+<ns0:path d="M72.0 195.0 L662.0 195.0" fill="none" stroke="#e6e6e6" stroke-width="1" />
+<ns0:text x="62.0" y="199.0" font-size="12" font-weight="400" text-anchor="end" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">10</ns0:text>
+<ns0:path d="M72.0 147.5 L662.0 147.5" fill="none" stroke="#e6e6e6" stroke-width="1" />
+<ns0:text x="62.0" y="151.5" font-size="12" font-weight="400" text-anchor="end" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">15</ns0:text>
+<ns0:path d="M72.0 100.0 L662.0 100.0" fill="none" stroke="#e6e6e6" stroke-width="1" />
+<ns0:text x="62.0" y="104.0" font-size="12" font-weight="400" text-anchor="end" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">20</ns0:text>
+<ns0:path d="M72.0 290.0 L662.0 290.0" fill="none" stroke="#d2d2d2" stroke-width="1" />
+<ns0:text x="72.0" y="310.0" font-size="12" font-weight="400" text-anchor="middle" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">0</ns0:text>
+<ns0:text x="211.7" y="310.0" font-size="12" font-weight="400" text-anchor="middle" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">90</ns0:text>
+<ns0:text x="351.5" y="310.0" font-size="12" font-weight="400" text-anchor="middle" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">180</ns0:text>
+<ns0:text x="491.2" y="310.0" font-size="12" font-weight="400" text-anchor="middle" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">270</ns0:text>
+<ns0:text x="630.9" y="310.0" font-size="12" font-weight="400" text-anchor="middle" fill="#505050" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">360</ns0:text>
+<ns0:text x="367.0" y="332.0" font-size="13" font-weight="400" text-anchor="middle" fill="#505050">Rows in the dataset, millions</ns0:text>
+<ns0:path d="M103.1 275.3 L134.1 267.0 L196.2 251.1 L258.3 233.3 L444.6 179.1 L630.9 133.3" fill="none" stroke="#d95926" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ns0:circle cx="103.1" cy="275.3" r="6" fill="white" /><ns0:circle cx="103.1" cy="275.3" r="4" fill="#d95926" />
+<ns0:circle cx="134.1" cy="267.0" r="6" fill="white" /><ns0:circle cx="134.1" cy="267.0" r="4" fill="#d95926" />
+<ns0:circle cx="196.2" cy="251.1" r="6" fill="white" /><ns0:circle cx="196.2" cy="251.1" r="4" fill="#d95926" />
+<ns0:circle cx="258.3" cy="233.3" r="6" fill="white" /><ns0:circle cx="258.3" cy="233.3" r="4" fill="#d95926" />
+<ns0:circle cx="444.6" cy="179.1" r="6" fill="white" /><ns0:circle cx="444.6" cy="179.1" r="4" fill="#d95926" />
+<ns0:circle cx="630.9" cy="133.3" r="6" fill="white" /><ns0:circle cx="630.9" cy="133.3" r="4" fill="#d95926" />
+<ns0:path d="M103.1 284.5 L134.1 284.3 L196.2 284.4 L258.3 284.2 L444.6 284.2 L630.9 284.3" fill="none" stroke="#0550ae" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<ns0:circle cx="103.1" cy="284.5" r="6" fill="white" /><ns0:circle cx="103.1" cy="284.5" r="4" fill="#0550ae" />
+<ns0:circle cx="134.1" cy="284.3" r="6" fill="white" /><ns0:circle cx="134.1" cy="284.3" r="4" fill="#0550ae" />
+<ns0:circle cx="196.2" cy="284.4" r="6" fill="white" /><ns0:circle cx="196.2" cy="284.4" r="4" fill="#0550ae" />
+<ns0:circle cx="258.3" cy="284.2" r="6" fill="white" /><ns0:circle cx="258.3" cy="284.2" r="4" fill="#0550ae" />
+<ns0:circle cx="444.6" cy="284.2" r="6" fill="white" /><ns0:circle cx="444.6" cy="284.2" r="4" fill="#0550ae" />
+<ns0:circle cx="630.9" cy="284.3" r="6" fill="white" /><ns0:circle cx="630.9" cy="284.3" r="4" fill="#0550ae" />
+<ns0:text x="620.9" y="121.3" font-size="13" font-weight="600" text-anchor="end" fill="#111111">16.5 GiB</ns0:text>
+<ns0:text x="628.9" y="270.3" font-size="13" font-weight="600" text-anchor="end" fill="#111111">0.6 GiB</ns0:text>
+</ns0:g></ns0:svg>

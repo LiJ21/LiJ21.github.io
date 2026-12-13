@@ -319,6 +319,16 @@
     "source_hash": "54709ede87837963252de4f7411bbd87675d5a5e8d2d785d60d8c7cb423d7acc",
     "text": "技术笔记 · ⟦0⟧"
   },
+  "blog/gardenpipe-bounded-memory/index.html.description": {
+    "provider": "ai-assisted",
+    "source_hash": "a11b711d874b12bffba2938f18588bdd4c0ef5990ebd78e0eea29bdbd354fe00",
+    "text": "本文介绍 GardenPipe，一个面向单机的训练框架，将内存用量视为可设置的预算。它的设计围绕一个问题展开：每一步最少需要保留多少历史信息？"
+  },
+  "blog/gardenpipe-bounded-memory/index.html.title": {
+    "provider": "ai-assisted",
+    "source_hash": "bcff80b26dc410fd935eb9095542eab13caec73b012909691dfaaf244037e502",
+    "text": "任意规模的数据，有界的内存 · ⟦0⟧"
+  },
   "blog/qleaf-inference-latency/index.html.description": {
     "provider": "assistant-draft",
     "source_hash": "69df77e8845352551d6a3f87b02e58ab166284f712d24cc8fc0f5fb5cba4dff0",
@@ -993,6 +1003,11 @@
     "provider": "assistant-draft",
     "source_hash": "478d8c03d92dddd838f29fd954f5d650ea800efefdf2dbb924ec1f75c7ee865f",
     "text": "⟦0⟧ · 人工智能、计算与交易"
+  },
+  "note.gardenpipe-bounded-memory.subtitle": {
+    "provider": "ai-assisted",
+    "source_hash": "9d9fa3567f09218a6553e4dfa39f19705c156ef46e03c4dce1fcedbef8f55785",
+    "text": "一次训练究竟需要记住什么？"
   },
   "note.qleaf-inference-latency.qleaf.block001": {
     "provider": "assistant-draft",
@@ -1804,6 +1819,11 @@
     "source_hash": "e8f342b0257416cf6c773a362ca4ac704a67d74826484de9c9dfaab22822e158",
     "text": "格林函数"
   },
+  "shared.515f38ac864e3da7": {
+    "provider": "ai-assisted",
+    "source_hash": "a11b711d874b12bffba2938f18588bdd4c0ef5990ebd78e0eea29bdbd354fe00",
+    "text": "本文介绍 GardenPipe，一个面向单机的训练框架，将内存用量视为可设置的预算。它的设计围绕一个问题展开：每一步最少需要保留多少历史信息？"
+  },
   "shared.539e7b7b67ab7874": {
     "provider": "assistant-draft",
     "source_hash": "59d7ff5c0b3b1c574da6c823e15ec9482494fa3552ed9637adb9c439a6c568cc",
@@ -1859,6 +1879,11 @@
     "source_hash": "0aeeb94d2e46ebad2a6dbb70906cdc6cb984ed59d7ce8406d8fdf121e33114c5",
     "text": "PDF · ⟦0⟧ ↓"
   },
+  "shared.791bc909fc0e0d61": {
+    "provider": "ai-assisted",
+    "source_hash": "33f3deb35d892172095694300540b92dc1041b278c349600e3f3f3bc434120e0",
+    "text": "⟦0⟧任意规模的数据，有界的内存⟦1⟧"
+  },
   "shared.8235eda2741de68d": {
     "provider": "assistant-draft",
     "source_hash": "8d3aa471dba498cdd3f50f5699510dbbe0009a53614a2eca2d0b7e924ecb6132",
@@ -1868,6 +1893,11 @@
     "provider": "assistant-draft",
     "source_hash": "beaec167d9b718a07b3e579003b0797e9d871641e7aeb6b66455281f413affbc",
     "text": "论文"
+  },
+  "shared.859acc091ecd17ed": {
+    "provider": "ai-assisted",
+    "source_hash": "940e923b8b2f3b8ae54add1b72ea6b3535ef2f74984225f6c619527e500739c1",
+    "text": "任意规模的数据，有界的内存"
   },
   "shared.8701f954069a428e": {
     "provider": "assistant-draft",

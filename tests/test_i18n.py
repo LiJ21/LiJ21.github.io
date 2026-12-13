@@ -86,14 +86,22 @@ class GeneratedSiteTests(unittest.TestCase):
             report = json.loads((checkout / "translations/reports/zh-Hans.json").read_text())
             self.assertIn("post.qleaf-inference-latency", report["stale_manual"])
 
-    def test_catalog_complete(self):
+    def test_catalog_complete_except_english_gardenpipe_fallback(self):
         report = json.loads((ROOT / "translations/reports/zh-Hans.json").read_text())
-        self.assertFalse(report["missing"])
+        catalog = json.loads((ROOT / "translations/source/zh-Hans.json").read_text())
+        # GardenPipe is published in English first; its body and figures use
+        # the supported, explicitly labelled English fallback until translated.
+        for key in report["missing"]:
+            context = catalog[key]["context"]
+            self.assertTrue(context == "blog/gardenpipe-bounded-memory/index.html"
+                            or context.startswith("assets/posts/gardenpipe-bounded-memory/"), key)
+        note = BeautifulSoup((ROOT / "zh/blog/gardenpipe-bounded-memory/index.html").read_text(), "html.parser")
+        self.assertTrue(note.select(".note-content [data-translation='fallback'][lang='en']"))
         self.assertFalse(report["invalid_cache"])
 
     def test_navigation_and_assets(self):
         names = ["index.html", "about.html", "projects.html", "publications.html",
-                 "contact.html", "blog.html", "404.html", "blog/qleaf-inference-latency/index.html"]
+                 "contact.html", "blog.html", "404.html", "blog/qleaf-inference-latency/index.html", "blog/gardenpipe-bounded-memory/index.html"]
         for prefix in ("", "zh/"):
             for name in names:
                 soup = BeautifulSoup((ROOT / prefix / name).read_text(), "html.parser")
@@ -113,7 +121,7 @@ class GeneratedSiteTests(unittest.TestCase):
                     self.assertTrue(target.exists(), f"{prefix}{name}: {url.path}")
         xml = ET.parse(ROOT / "sitemap.xml")
         urls = [element.text for element in xml.iter() if element.tag.endswith("}loc")]
-        self.assertEqual(len(urls), 14)
+        self.assertEqual(len(urls), 16)
         self.assertNotIn("https://jjli.info/404.html", urls)
 
     def test_benchmark_numbers_and_code_preserved(self):

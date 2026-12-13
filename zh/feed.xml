@@ -6,6 +6,15 @@
     <description>关于机器学习、计算系统、市场与物理的笔记。</description>
     <language>zh-Hans</language>
     <item>
+      <title>任意规模的数据，有界的内存</title>
+      <link>https://jjli.info/zh/blog/gardenpipe-bounded-memory/</link>
+      <guid>https://jjli.info/zh/blog/gardenpipe-bounded-memory/</guid>
+      <description>本文介绍 GardenPipe，一个面向单机的训练框架，将内存用量视为可设置的预算。它的设计围绕一个问题展开：每一步最少需要保留多少历史信息？</description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <category>机器学习</category>
+      <category>计算系统</category>
+    </item>
+    <item>
       <title>树模型的超低延迟推理</title>
       <link>https://jjli.info/zh/blog/qleaf-inference-latency/</link>
       <guid>https://jjli.info/zh/blog/qleaf-inference-latency/</guid>
